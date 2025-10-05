@@ -1,0 +1,786 @@
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.01.08.png
+CAICO examentraining 30 vragen
+
+© Rene Nadorp ‘= Bekijk alle vragen =
+
+Vraag 1 van 30
+
+Oefenvragen (3)
+
+Je bent als Al compliance officer betrokken bij de ontwikkeling van een Al-gestuurde app die
+blinden en slechtzienden helpt om zelfstandig boodschappen te doen. De app gebruikt
+computer vision om producten te herkennen en geeft gesproken indicaties aan de gebruiker.
+Welk van de volgende aspecten van de app volgt uit het vereiste van Universal Design?
+
+A. De app is compatibel met verschillende hulptechnologieén en biedt aanpasbare
+interfaces voor diverse gebruikersbehoeften.
+
+B. Er is een 24/7 helpdesk beschikbaar om gebruikers te assisteren bij technische
+problemen of vragen over productherkenning.
+
+C. De Al-algoritmes voor productherkenning worden regelmatig geupdatet om de
+nauwkeurigheid te verbeteren en nieuwe producten toe te voegen.
+
+D. De app verzamelt gebruikersgegevens om gepersonaliseerde productaanbevelingen
+te doen op basis van eerdere aankopen.
+
+Selectie wissen
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.01.49.png
+Vraag 2 van 30
+
+Oefenvragen (3)
+
+Je bent als Al compliance officer betrokken bij implementatie van een Al-systeem
+implementeert voor het analyseren van juridische documenten bij de rechtbank Groot-Juinen.
+Welke van de onderstaande scenario's illustreert een uitdaging die specifiek kan optreden bij
+het toepassen van dit Al-systeem in de rechtspraak en juridische besluitvorming?
+
+A. Het Al-systeem kan juridische precedenten over het hoofd zien of verkeerd
+
+interpreteren, waardoor de rechten van verdachten of andere procespartijen in
+gevaar komen.
+
+B. De implementatie van het Al-systeem vereist een uitgebreide herziening van de IT-
+infrastructuur van de rechtbank, wat het budget overschrijdt.
+
+C. Rechters en juridisch personeel hebben mogelijk onvoldoende digitale vaardigheden
+om effectief met het nieuwe Al-systeem te werken.
+
+D. Het gebruik van het Al-systeem leidt tot vragen over de onafhankelijkheid van de
+rechtspraak omdat de leverancier toegang heeft tot gevoelige rechtbankdata.
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.02.05.png
+Vraag 3 van 30 -)
+
+Oefenvragen (3)
+
+Wat is een effectieve strategie om overreliance op Al te verminderen?
+
+( : ) A. DeAl uitgebreide motivatie laten geven op de uitkomst
+( ) B. De mens een eigen uitkomst laten verzinnen voordat de Al de uitkomst laat zien
+( ) C. DeAl alleen voorbereidende stappen te laten nemen en geen besluiten
+
+) D. Een dubbelcheck toevoegen waarbij de mens de uitvoer van de Al moet bevestigen
+
+of afkeuren
+
+Selectie wissen
+
+Nt
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.02.15.png
+Vraag 4 van 30
+
+Oefenvragen (4)
+
+Je adviseert als CAICO het ministerie van Economische Zaken over de negatieve milieu-impact
+van Al. Welke beleidslijn is maatschappelijk het nuttigst om deze impact te reduceren?
+
+A. Stimuleren van onderzoek naar en ontwikkeling van energie-efficiéntere Al-
+algoritmen en -infrastructuur, bijvoorbeeld door gerichte subsidies en investeringen.
+
+B. Invoeren van strikte energieprestatienormen en rapportageverplichtingen voor Al-
+systemen, vergelijkbaar met energielabels voor huishoudelijke apparaten.
+
+C. Beprijzen van de CO2-uitstoot en het energieverbruik van Al-activiteiten, bijvoorbeeld
+door een heffing op de elektriciteitsrekening van datacenters en Al-bedrijven.
+
+D. Verplichten van het gebruik van duurzame energiebronnen, zoals zonne- en
+windenergie, voor het trainen en draaien van Al-modellen.
+
+Selectie wissen
+
+r
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.02.25.png
+Vraag 5 van 30
+
+Oefenvragen (3)
+
+Een bedrijf heeft een Al-systeem ontwikkeld dat gezichtsherkenning gebruikt om werknemers
+toegang te verlenen tot verschillende bedrijfsruimtes. Welke analyse van de compliance
+vereisten is correct?
+
+A. Het systeem valt onder de transparantievereisten van de Al Act en moet duidelijk
+communiceren dat Al wordt gebruikt, maar valt niet onder de hoog-risico categorie
+omdat het enkel voor toegangscontrole wordt gebruikt.
+
+B. Dit is een verboden praktijk onder de Al Act omdat biometrische identificatie altijd
+verboden is ongeacht het doel.
+
+C. Het systeem valt onder de hoog-risico categorie omdat alle vormen van biometrische
+identificatie automatisch als hoog-risico worden beschouwd.
+
+D. Het systeem mag alleen worden geimplementeerd na goedkeuring door de nationale
+toezichthouder en met uitdrukkelijke toestemming van elke individuele werknemer.
+
+Selectie wissen
+
+Qy
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.02.43.png
+Vraag 6 van 30
+
+Oefenvragen (3)
+
+Een webwinkel besluit een op ChatGPT gebaseerde chatbot in te zetten voor eerstelijns
+klantenservice. De chatbot is geprogrammeerd met de beslisregel dat een klacht over een
+bestelling van minder dan 15 euro automatisch mag worden toegekend. Is deze chatbot een Al-
+systeem onder de Al Act?
+
+A. Ja, omdat de chatbot een specifiek doel heeft en met inferentie opereert via
+ChatGPT, ongeacht de aanwezigheid van de geprogrammeerde beslisregel.
+
+B. Nee, omdat de geprogrammeerde beslisregel van 15 euro niet via inferentie tot stand
+is gekomen, wat de chatbot diskwalificeert als Al-systeem onder de Al Act
+
+C. Ja, maar alleen voor interacties die niet gerelateerd zijn aan de 15 euro beslisregel,
+omdat alleen die delen van de chatbot met inferentie werken
+
+D. Nee, omdat de combinatie van een op regels gebaseerde besluitvorming en een op
+inferentie gebaseerde chat niet voldoet aan de consistentie-eis voor Al-systemen
+onder de Al Act
+
+Selectie wissen
+
+iN
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.02.53.png
+Vraag 7 van 30
+
+Oefenvragen (4)
+
+Bij het ontwerpen van een interface voor menselijk toezicht op Al-systemen zijn verschillende
+ontwerpprincipes mogelijk. Welke van de onderstaande ontwerpkeuzes draagt het meest bij
+aan de effectiviteit daarvan op Al-systemen in productieomgevingen?
+
+A. Implementatie van een gecentraliseerde noodstop-functionaliteit die directe
+onderbreking van Al-operaties mogelijk maakt wanneer gevaarlijk gedrag wordt
+gesignaleerd
+
+B. Integratie van een transparantie-dashboard dat de besluitvormingslogica van het Al-
+systeem visualiseert en de onderliggende redenering bij elke output inzichtelijk
+maakt
+
+C. Toepassing van versimpelde algoritmes die weliswaar minder complex zijn maar
+daardoor beter te doorgronden zijn voor menselijke toezichthouders tijdens
+operationele controles
+
+D. Implementatie van geavanceerde monitoring-tools die automatisch afwijkende
+patronen in de Al-output detecteren en categoriseren, gecombineerd met een early
+warning systeem dat toezichthouders proactief attendeert op potentiéle anomalieén
+in de systeemprestaties
+
+Selectie wissen
+
+Nt
+
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.03.11.png
+Vraag 8 van 30
+
+Oefenvragen (4)
+
+Wat is de belangrijkste uitdaging bij het waarborgen van energie-efficiéntie in Al-systemen,
+specifiek in de context van grootschalige machine learning modellen die worden getraind in
+datacenters?
+
+A. Het gebrek aan transparantie en standaardisatie in het meten en rapporteren van het
+energieverbruik en de CO2-uitstoot van Al-systemen, waardoor het moeilijk is om de
+energie-efficiéntie te vergelijken en te verbeteren.
+
+B. De snelle toename in omvang en complexiteit van Al-modellen, waardoor de
+benodigde rekenkracht en dus het energieverbruik exponentieel stijgt, vaak sneller
+dan de ontwikkeling van energiezuinige hardware en algoritmen.
+
+C. De fragmentatie in het onderzoek naar energie-efficiénte Al, met veel op zichzelf
+staande initiatieven en een gebrek aan codrdinatie en kennisdeling tussen
+onderzoekers, industrie en beleidsmakers.
+
+D. De prioriteit die in de Al-gemeenschap wordt gegeven aan het verbeteren van de
+nauwkeurigheid en prestaties van modellen, vaak ten koste van de energie-efficiéntie
+en duurzaamheid.
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.05.16.png
+Vraag 9 van 30 -)
+
+Oefenvragen (4)
+
+In een Al-systeem voor het beoordelen van hypotheekaanvragen blijkt dat de trainingsdata
+vooral bestaat uit aanvragen uit stedelijke gebieden met hoge inkomens. Welke conclusie trekt
+u over mogelijke bias?
+
+( / ) A. De dataset is ongeschikt omdat deze niet representatief is voor alle
+hypotheekaanvragen en moet volledig worden vervangen.
+
+(_) B. Eris geen significant probleem omdat stedelijke gebieden met hoge inkomens de
+belangrijkste doelgroep vormen voor hypotheekverstrekkers.
+
+(_) C. De dataset kan leiden tot oneerlijke behandeling van aanvragers uit andere gebieden
+en inkomensgroepen, wat mitigatie vereist.
+
+( / ) D. Menselijk toezicht moet de beoordelingen evalueren op potentiéle bias en daarbij
+extra focussen op dit gegeven.
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.05.26.png
+Vraag 10 van 30 —)
+
+Oefenvragen (1)
+
+Een bedrijf ontwikkelt een Al-systeem voor het screenen van sollicitaties. Welke aanpak zou
+het meest effectief zijn om genderbiases in dit systeem te verminderen?
+
+A. Het verwijderen van alle genderspecifieke termen uit de trainingsdataset
+( ) B. Het toevoegen van meer diverse CV's aan de trainingsdataset
+C. Het implementeren van een quotasysteem in het selectieproces
+
+( ; ) D. Het gebruik van een dubbelblind beoordelingsproces naast de Al-screening
+
+Selectie wissen
+
+»
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.05.55.png
+Vraag 11 van 30
+
+Oefenvragen (5)
+
+Je bent als CAICO verantwoordelijk voor het implementeren van een complex Al-systeem in
+een juridische context, waarbij menselijke controle en toezicht essentieel zijn. Welke van de
+onderstaande acties zou je eerst ondernemen om te garanderen dat menselijke controle
+effectief wordt gehandhaafd?
+
+A. Het ontwikkelen van gedetailleerde documentatie over de interne werking van het Al-
+systeem, zodat alle berekeningen en processen volledig transparant zijn
+
+B. Het vaststellen van specifieke protocollen voor menselijke controle en
+besluitvorming, en ervoor zorgen dat deze protocollen worden gevolgd tijdens het
+gebruik van het Al-systeem
+
+C. Het bijwerken van alle wet- en regelgevingsadviezen, zodat juridische kaders up-to-
+date zijn met de Al-systemen
+
+D. Het uitvoeren van regelmatige audits van de Al-algoritmes om te controleren op
+fouten en onnauwkeurigheden in de interne werking van het systeem
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.06.25.png
+Vraag 12 van 30 -)
+
+Oefenvragen (3)
+
+Bij inzet van Explainable Al (XAI) bestaat het risico dat de uitleg onjuist is. Welke van
+onderstaande beweringen geeft hiervoor de beste verklaring?
+
+; ) A. XAI analyses worden door een andere partij gemaakt, die geen toegang heeft tot de
+ontwerpkeuzes of data. Hierdoor zullen vrijwel altijd dingen worden gemist of
+verkeerd geinterpreteerd.
+
+) B. XAI analyses redeneren terug op basis van de uitvoer, en kunnen daarbij een ander
+pad nemen dan wat het eigenlijke model had gebruikt om tot die uitvoer te komen
+
+~) C. XAl analyses streven naar neutrale accuratesse, terwijl Al vaak in een vijandige
+context (beoordeling, afkeuring) gebruikt wordt zodat andersoortige uitleg nodig is
+
+D. XAI analyses wekken de indruk dat de Al gelijk heeft ("overconfidence")
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.07.26.png
+Vraag 13 van 30 n
+
+Oefenvragen (1)
+
+\
+£
+
+Wat is de juiste beschrijving van een Fundamental Rights Impact Assessment (FRIA) volgens
+de Al Act?
+
+) A. Een gestructureerde evaluatie die de potentiéle impact van een Al-systeem op
+fundamentele rechten beoordeelt en mitigatiemaatregelen identificeert.
+
+( ) B. Een technische test die de robuustheid van een Al-systeem meet tegen
+cyberaanvallen en de beveiligingsimplicaties voor fundamentele rechten beoordeelt.
+
+C) C. Een documentatieprocedure die vereist dat providers van Al-systemen alle
+beschermingsmaatregelen rondom fundamentele rechten vastleggen.
+
+C ) D. Een auditproces dat uitsluitend plaatsvindt nadat een Al-systeem is geimplementeerd
+en waarbij een onafhankelijke derde partij de naleving beoordeelt.
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.07.34.png
+Vraag 14 van 30 —
+Oefenvragen (4) “|
+
+De Al Act eist voor hoogrisico-Al onder meer de inzet van een risicomanagementproces. Veel
+bedrijven hebben al dergelijke processen, zij het wellicht niet gericht op de specifieke risico's
+van Al. Wat zal de impact zijn op deze processen wanneer men hoogrisico-Al hierin wil
+integreren?
+
+(_) A. Nihil, risicobeheersing is risicobeheersing en Al-risico's zijn daarin niet fundamenteel
+anders.
+
+(_)  B. Significant, Al risico's zijn vele malen complexer dan traditionele risico's dus deze
+processen worden fors complexer.
+
+(_) C. Irrelevant, het beheersen van Al risico's is fundamenteel anders en vereist dus een
+geheel nieuw, losstaand proces
+
+( 7 ) D. Positief, Al verlaagt de complexiteit van de bestaande processen voor
+risicobeoordeling en -beheer
+
+Selectie wissen
+
+ay
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.07.45.png
+Vraag 15 van 30
+
+Oefenvragen (2)
+
+Het bedrijf JuinChat bouwt een app met een sociale Al voor eenzame ouderen. De
+onderliggende Al-technologie is Google Gemini, aangevuld met een eigen dataset en prompts
+om de uitvoer aan te passen naar de behoeftes van de doelgroep. Zij noemt deze "Bakk-Al
+doen?". In de terminologie van de Al Act:
+
+C) A. Is JuinChat de 'deployer' en Google de 'provider'
+
+O B. Is JuinChat zowel 'deployer' als 'provider'
+
+O C. Is JuinChat de 'importer' en Google de 'provider'
+
+©) D. Is JuinChat de ‘importer’ en Google de ‘deployer’
+
+Selectie wissen
+
+r
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.08.14.png
+Vraag 16 van 30 -)
+
+Oefenvragen (5)
+
+Als Al compliance officer maak je deel uit van een Al-ontwikkelingsteam. Dit werkt aan een
+nieuw Al-systeem te ontwerpen voor persoonlijke assistentie dat wereldwijd zal worden
+gebruikt. Het team ziet diversiteit en representativiteit als kernprincipe. Helaas is er maar
+beperkt budget vanuit investeerders. Welke eerste keuze zou je maken om diversiteit en
+representativiteit binnen het systeem te waarborgen?
+
+; ) A. Beginnen met het verzamelen van diverse sets van data uit enkele strategische
+geografische regio's en pas culturele nuances toe in de taalmodellen binnen die
+gebieden.
+
+) B. Investeer primair in het ontwikkelen van één aanpasbare gebruikersinterface die de
+meest voorkomende fysieke en cognitieve behoeften dekt.
+
+) C. Start met een focus op één aspect van diversiteit (bijvoorbeeld demografisch) en
+breid vervolgens stapsgewijs uit naar andere aspecten naarmate er meer middelen
+beschikbaar komen.
+
+O D. Beperk het aanbod van het systeem tot enkele specifieke regio's om zo de mate van
+diversiteit en representativiteit te kunnen meten en bijstellen binnen de beperkte
+middelen.
+
+®
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.08.26.png
+Vraag 17 van 30 Q
+Oefenvragen (1)
+
+Wie is onder de Al Act aansprakelijk voor de schade die wordt veroorzaakt door een Al-
+systeem?
+
+O A. De ontwikkelaar (provider) van het Al-systeem
+O B. De gebruiksverantwoordelijke (deployer) van het Al-systeem
+
+O C. De Europese importeur of distributeur
+
+O D. Geen van deze partijen
+
+Selectie wissen
+
+r
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.08.34.png
+Vraag 18 van 30 in
+Oefenvragen (2)
+
+Wat zijn specifieke cyberbeveiligingsuitdagingen voor Al-systemen?
+
+O A. De BIV-driehoek: Beschikbaarheid, Integriteit en Vertrouwelijkheid
+O B. De TVR-driehoek: Transparantie, Verantwoordelijkheid, en Robuustheid
+
+O C. De ECV-driehoek: Ethiek, Controleerbaarheid, en Veerkracht
+
+O D. De DMD-driehoek: Data-integriteit, Modelbeveiliging, en Detecteerbaarheid
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.08.42.png
+Vraag 19 van 30
+
+Oefenvragen (3)
+
+>
+
+Een organisatie past ter beveiliging een Al toe die met camera's en biometrie bezoekers en
+werknemers herkent en beslist of zij een ruimte mogen betreden. ledere actie van het Al
+systeem moet door een menselijke beveiliger worden goedgekeurd alvorens deze effect heeft.
+Dit systeem kent
+
+() A. Geen autonomie, omdat de mens iedere actie goed moet keuren en het systeem zelf
+
+dus niets kan doen
+
+( +») B. Een beperkte mate van autonomie; het systeem bereidt de beslissing voor en het
+menselijk toezicht is gericht op preventie van fouten
+
+C ) ©. Een hoge mate van autonomie; het systeem leidt zelf af hoe op basis van de invoer
+tot uitvoer wordt gekomen
+
+C ) D. Een hoge mate van autonomie, omdat in de praktijk de beveiliger de Al zal volgen
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.08.52.png
+Vraag 20 van 30
+
+Oefenvragen (4)
+
+Een grote tech-onderneming wil per direct stappen zetten richting ethisch verantwoorde Al-
+inzet. Welke aanpak zou binnen drie maanden de meeste impact kunnen hebben in het
+bevorderen van ethisch Al-gebruik binnen de organisatie?
+
+(_) A. Het adopteren en aanpassen van bestaande ethische Al-richtlijnen voor directe
+toepassing binnen de organisatie
+
+( ) B. Het uitvoeren van een snelle scan van de huidige Al-systemen om hoog-risico
+toepassingen te identificeren
+
+(_) C. Het organiseren van wekelijkse ethische bewustwordingssessies met ontwikkelteams
+en projectmanagers
+
+(_) D. Het aanstellen van ethische ambassadeurs binnen elk Al-ontwikkelteam die basic
+ethische checks uitvoeren
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.09.12.png
+Vraag 21 van 30 2)
+
+Oefenvragen (2)
+
+Waarom is uitlegbaarheid belangrijk in relatie tot Al-besluitvorming?
+
+O A. De maatschappelijke weerstand tegen Al-besluitvorming is makkelijker te weerleggen
+bij een uitlegbaar werkend systeem
+
+C ) B. Een uitlegbaar werkend systeem vereist minder menselijke supervisie, waardoor dit
+
+effectiever kan worden uitgevoerd wanneer het wel nodig is
+
+O C. Uitlegbaarheid vergroot het begrip en vertrouwen van de gebruiker
+
+O D. Uitlegbaarheid en Al-besluitvorming staan los van elkaar
+
+Selectie wissen
+
+Opslaan en later afmaken
+»
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 14.09.25.png
+Vraag 22 van 30 Rn
+Oefenvragen (4)
+
+Overweeg de volgende uitspraken over de robuustheid van Al-systemen:
+
+|. Technische robuustheid van een Al-systeem houdt in dat het systeem bestand is tegen
+storingen en consistent functioneert onder verschillende omstandigheden.
+
+Il. Sociale robuustheid van een Al-systeem impliceert dat het systeem in staat is om ethisch
+verantwoorde beslissingen te nemen in complexe sociale contexten.
+
+(.) A. Zowel stelling | als I is juist
+
+() B. Alleen stelling | is juist
+
+() C. Alleen stelling II is juist
+
+O D. Geen van beide stellingen is juist.
+
+Selectie wissen
+
+x
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 15.31.57.png
+Vraag 23 van 30 in
+
+Oefenvragen (1)
+
+In december 2022 introduceerde de Braziliaanse regering een wetsvoorstel om Al te reguleren.
+Dit wetsvoorstel vertoonde sterke gelijkenis met de Europese Al Act die op dat moment
+behandeld werd. Brazilié benadrukte dat aansluiten bij de Europese regels goed zou zijn om de
+handelsrelatie met de EU te versterken. Hoe wordt het effect wel genoemd dat hieraan ten
+grondslag ligt?
+
+O A. Het globaliserings-effect
+
+C) B. De Europese normatieve golf
+
+() C. Het BRIC-effect
+
+O D. Het Brussel-effect
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 15.32.13.png
+Vraag 24 van 30
+
+Oefenvragen (4)
+
+d)
+
+Bij het evalueren van een Al-systeem dat wordt gebruikt voor het screenen van
+hypotheekaanvragen, constateert u dat het systeem een lagere goedkeuringsratio heeft voor
+aanvragers onder de 30 jaar. Wat is de meest passende volgende stap?
+
+() A. Onderzoeken of dit verschil objectief gerechtvaardigd is door relevante factoren
+
+zoals inkomensstabiliteit, en zo niet, het model aanpassen om leeftijdsneutraliteit te
+bevorderen.
+
+( ) B. Het systeem onmiddellijk uit gebruik nemen omdat discriminatie op basis van leeftijd
+verboden is onder de Al Act.
+
+( ) C. Een disclaimer toevoegen bij het gebruik van het systeem dat resultaten mogelijk
+beinvioed worden door leeftijd en deze door mensen moeten worden gecontroleerd.
+
+( ) D. Het verschil accepteren omdat jonge aanvragers statistisch gezien een hoger risico
+vormen voor hypotheekverstrekkers.
+
+Selectie wissen
+
+r
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 15.32.20.png
+Vraag 25 van 30 a
+Oefenvragen (1)
+
+In de context van een Al-systeem dat gebruikt wordt voor medische diagnose, wanneer is
+sprake van een vals positief?
+
+(_) A. Het systeem identificeert correct een ziekte die daadwerkelijk bij de patiént aanwezig
+is
+
+(_) B. Het systeem geeft ten onrechte aan dat een gezonde patiént de ziekte heeft
+
+() C. Het systeem identificeert correct dat een gezonde patiént de ziekte niet heeft
+
+( ) D. Het systeem geeft ten onrechte aan dat een zieke patiént de ziekte niet heeft
+
+Selectie wissen
+
+Opslaan en later afmaken r
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 15.32.31.png
+Vraag 26 van 30 in
+
+Oefenvragen (3)
+
+Wat is het grootste verschil tussen Al en algoritmes?
+
+e) A. Het begrip Al is veel breder dan het concept algoritmes
+
+O B. Het concept algoritmes is veel breder dan het begrip Al
+
+O C. Algoritmen zijn instructies die processtappen uitvoeren, terwijl Al geen gebruik maakt
+van instructies
+
+O D. Al is altijd uitgevoerd in software, terwijl algoritmes ook puur in hardware uitgevoerd
+kunnen worden
+
+Selectie wissen
+
+‘tty
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 15.32.42.png
+Vraag 27 van 30
+
+Oefenvragen (4)
+
+Een ziekenhuis overweegt de implementatie van Al-gestuurde carebots voor basiszorg en
+patiéntmonitoring. Welke overweging weegt het zwaarst bij de ethische evaluatie van deze
+implementatie?
+
+O A. De potentiéle kostenbesparingen door verminderde personeelsbehoeften
+
+e) B. De mogelijke verbetering in 24/7 patiéntmonitoring en responstijden
+
+O C. Het risico op verminderd menselijk contact en emotionele ondersteuning voor
+patiénten
+
+O D. De technologische betrouwbaarheid en nauwkeurigheid van de carebots
+
+Selectie wissen
+
+Nt
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 15.32.54.png
+Vraag 28 van 30 Q
+Oefenvragen (3)
+
+Wanneer een ambtenaar besluiten in conceptvorm door ChatGPT laat omschrijven tot formele
+teksten, is dat mogelijk hoogrisico-Al. Welke 'bagatel'-uitzondering zou echter goed kunnen
+passen bij deze werkwijze?
+
+oo
+
+(.) A. Dit is een "narrow procedural task"
+
+O B. Dit is alleen "improves the result of human work"
+
+O C. Dit is "detects deviations from decision-making patterns"
+
+O D. Dit is "only performs a preparatory task"
+
+Selectie wissen
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 15.33.05.png
+Vraag 29 van 30 Q
+
+Oefenvragen (4)
+
+Welke aanpak is het meest effectief voor het versterken van menselijke agency in Al-
+systemen?
+
+O A. Het duidelijk identificeren van Al-systemen als niet-menselijk
+
+O B. Het integreren van menselijke feedbackloops in het Al-systeem
+
+O C. Het implementeren van een verplichte 'human-in-the-loop' benadering voor alle Al-
+toepassingen
+
+O D. Het ontwikkelen van Al-systemen die hun besluitvormingsproces kunnen uitleggen
+
+Selectie wissen
+
+tt
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+Screenshot 2025-06-30 at 15.33.16.png
+Vraag 30 van 30
+
+Oefenvragen (4)
+
+Overweeg de volgende stellingen met betrekking tot verantwoording in Al-systemen:
+
+|. Verantwoording (accountability) in Al vereist de rechtvaardiging van
+besluitvormingsprocessen en het aangaan van dialoog over mogelijke bezwaren.
+
+ll. Transparantie in Al beperkt zich tot het onthullen van hoe het systeem tot een beslissing of
+conclusie komt.
+
+A. Zowel stelling | als II is juist
+B. Alleen stelling | is juist
+C. Alleen stelling II is juist
+
+D. Geen van beide stellingen is juist.
+
+Opslaan en later afmaken
+
+________________________________________________________________________________________________________________________________________________________________________________________________________
+ocr.txt

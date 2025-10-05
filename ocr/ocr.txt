@@ -1,0 +1,3628 @@
+Question: Which of the following statements is NOT a Data Management principle?
+a) Data is an asset with unique properties.
+b) Managing data means managing the quality of data.
+c) It takes metadata to manage data.
+d) Different types of data have different lifecycle characteristics.
+e) Abalance between strategic and operational needs is not required.
+
+Question: Value is the difference between the cost of a thing and the benefit derived from that thing, and for data is more complicated to calculate.
+a) True
+b) False
+
+Question: Which of the following statements is NOT correct in the context of the visuals of DAMA’s Data Management Framework?
+a) The DAMA Wheel defines the set of Data Management knowledge areas.
+b) The environmental factors hexagon puts goals and principles in the center.
+c) The Context Diagram presents the details within each knowledge area.
+d) Inthe Data Management Framework, the relationship between the different knowledge areas is described.
+e) The environmental factors hexagon shows the relationship between people, process and technology.
+
+Question: The data lifecycle is based on the product lifecycle.
+a) True
+b) False
+
+Question: Which of the following knowledge areas is described as ‘the process of discovering, analyzing, representing, and communicating data requirements’?
+a) Data governance.
+b) Data architecture.
+c) Document and content management.
+d) Data modeling and design.
+e) Data warehousing and business intelligence.
+
+Question: Which of the following is a core concept of Data Handling Ethics?
+a) Impact on people.
+b) Potential for misuse.
+c) Economic value of data.
+d) The data is expected to be complete and accurate.
+e) All ofthe above.
+
+Question: Which of the following is a deliverable in the Data Handling Ethics context diagram?
+a) Business strategy and goals.
+b) Business culture.
+c) Regulations.
+d) Ethical data handling strategy.
+e) Existing corporate policies.
+
+Question: Data minimization is described as ‘Data must be kept in a form that permits identification of data subjects (individuals) for the purposes for which the personal data was processed.
+a) True
+b) False
+
+Question: Which scenario of using data violates the ethical use of data?
+a) Timing.
+b) Misleading visualizations.
+c) Unclear definitions or invalid comparisons.
+d) Hunch and search.
+e) All the above.
+
+Question: What does the ethical risk model in a sampling project NOT include?
+a) Identification.
+b) Behavior capture.
+c) Bl/Analytics/Data Science.
+d) Data Governance.
+e) Results.
+
+Question: Which of the following is an input in the Data Governance and Stewardship context diagram?
+a) Data Governance scorecard.
+b) Data maturity assessment.
+c) Data strategy.
+d) Business glossary.
+e) Operating framework.
+
+Question: Which driver for Data Governance is focusing on improving processes (instead of reducing risks)?
+a) Data security.
+b) Privacy.
+c) General risk management.
+d) Regulatory compliance.
+e) All of the above.
+
+Question: Which of the following statements describes a Data Governance Council?
+a) The primary and highest authority organization for data governance in an organization.
+b) Manages the data governance initiatives.
+c) Ongoing focus on enterprise-level data definitions and data management standards across all knowledge areas.
+d) Communities of interest focused on one or more specific subject areas or projects.
+e) Adepartmental data governance council in large organizations.
+
+Question: The first activity to be performed in the implementation of Data Governance is?
+a) Develop Data Governance strategy.
+b) Perform readiness assessment.
+c) Perform discovery and business alignment.
+d) Define Data Governance for the organization.
+e) Develop organizational touchpoints.
+Question: A data-centric organization values data as an asset and manages data through all phases of its lifecycle.
+a) True
+b) False
+Question: What is a synonym for a trustee?
+a) Data privacy officer.
+b) Data steward.
+c) Chief Information Security Officer (CISO).
+d) Stakeholder.
+e) Data owner.
+Question: Which of the following statements is NOT correct in the context of Data Governance?
+a) Data policies support standards.
+b) Data policies vary widely across organizations.
+c) Data policies describe the ‘what’.
+d) Data policies describe the ‘how’.
+e) Data policies are directives that codify principles and management intent into fundamental rules.
+Question: Which of the following type of data steward is described as ‘having oversight of a data domain across business functions’?
+a) Enterprise data steward.
+b) Chief data steward.
+c) Executive data steward.
+d) Business steward.
+e) Technical data steward.
+Question: Which of the following is NOT included when performing a readiness assessment?
+a) Capacity to change.
+b) Monitoring controls that detect unexpected events.
+c) Data management maturity.
+d) Collaborative readiness.
+e) Business alignment.
+Question: A business case must be adjusted periodically to reflect the changing priorities and financial realities of the organization.
+a) True
+b) False
+Question: Which principle for data asset accounting is described as ‘value the data as an asset at a level that makes the most sense, or is the easiest to measure’?
+a) Value Principle.
+b) Level of Valuation Principle.
+c) Risk Principle.
+d) Going Concern Principle.
+e) Quality Principle.
+
+Question: Which of the following is NOT an example of touch points that support alignment and cohesiveness of enterprise data governance in areas outside the direct authority of the Chief Data Officer?
+a) Procurement and contracts.
+b) Regulatory compliance.
+c) Budget and funding.
+d) System development lifecycle framework.
+e) Business alignment assessment.
+
+Question: In a change management process, communications is key. Which of the following is NOT related to communications in this context?
+a) Implementing data management training.
+b) Promoting the value of data assets.
+c) Documenting stakeholder viewpoints and resolution alternatives.
+d) Monitoring and acting on feedback about data governance activities.
+e) Implementing new metrics and KPIs for realignment to support behaviors.
+
+Question: Which of the following is NOT a way to measure the value of data for an organization?
+a) Replacement cost.
+b) Risk cost.
+c) Selling data.
+d) Market value.
+e) Total cost of ownership.
+Question: When constructing an organization’s operating model, the impact of regulation is not relevan
+a) True
+b) False
+
+Question: Which column in the Zachman Framework refers to ‘entities used to build the architecture’?
+a) Where
+b) Who
+c) What
+d) When
+e) How
+Question: Data and enterprise architecture deal with complexity from two viewpoints: quantity-oriented and innovation-oriented.
+a) True
+b) False
+Question: Which of the following is NOT an Enterprise Data Architecture project-related activity?
+a) Define scope.
+b) Choose methodology.
+c) Implement.
+d) Design.
+e) Understand business requirements.
+
+Question: Architecture designs can be aspirational or future-looking, implemented and active, or plans for retirement. Each topic must be well-documented. Which of the following refers to ‘products expected to be available for use in the next 2+ years’?
+a) Current
+b) Deployment period
+c) Strategic
+d) Retirement
+e) Containment
+Question: Which of the following development methodologies is described by ‘learn and construct in gradual steps, creates a prototype based on vague overall requirements’?
+a) Waterfall
+b) Agile
+c) DevOps
+d) Lean
+e) Incremental
+
+Question: Data architecture artifacts are usually captured within development projects, and then standardized and managed by data architects.
+a) True
+b) False
+
+Question: Which of the following is NOT a Data Architecture governance activity?
+a) Overseeing projects.
+b) Managing architectural designs, lifecycle and tools.
+c) Defining standards.
+d) Managing the availability of data throughout the data lifecycle.
+e) Creating data-related artifacts.
+Question: Which of the following is an input in the data architecture context diagram?
+a) Implementation roadmap.
+b) Data flows.
+c) Enterprise data model.
+d) Data value chains.
+e) Enterprise Architecture.
+Question: Which of the following is NOT an architecture domain?
+a) Elements
+b) Dependencies
+c) Reliability
+d) Roles
+e) Purpose
+
+Question: Identify data storage and processing is one of the goals of data architecture.
+a) True
+b) False
+
+Question: Which of the following is NOT a deliverable of the data modeling process?
+a) Definitions.
+b) Initial data requirements.
+c) Diagram.
+d) Issues and outstanding questions.
+e) Lineage.
+
+Question: Forward engineering is the process of building a new application beginning with the requirements.
+a) True
+b) False
+
+Question: Which of the following is NOT a designing principle for a DBA in database design?
+a) Resiliency
+b) Performance and ease of use
+c) Integrity
+d) Security
+e) Maintainability
+
+Question: In data modeling, what is the purpose of a surrogate key?
+a) It assures that a value in a specific column in a table is unique.
+b) It establishes relationships between tables/entities.
+c) It is an additional key that can be used in addition to the primary key to locate specific data.
+d) It serves a technical function in a table, not visible to end users.
+e) It identifies the entity instance to which it belongs.
+
+Question: Data model validation can be done by using a Data Model Scorecard.
+a) True
+b) False
+
+Question: From which entity category are order, complaint, and return examples?
+a) What
+b) When
+c) Where
+d) Why
+e) Measurement
+
+Question: ????
+a)  Detail-oriented.
+b) Uniquely linked set of normalized tables.
+c) Time-based.
+d) Best of breed between thir rmal form and star schema.
+e) Low scalability.
+Question: The acronym SDLC stands for System Development Life Cycle.
+a) True
+b) False
+Question: Which of the following normal forms is described by ‘ensures each entity has the minimal primary key and that every attribute depends on the complete primary’?
+a) First normal form (1NF).
+b) Second normal form (2NF).
+c) Third normal form (3NF).
+d) Fourth normal form (4NF).
+e) Fifth normal form (SNF).
+
+Question: In supertype partition the supertype entity’s attributes are included as nullable columns into a table.
+a) True
+b) False
+
+Question: Which of the following is the first step when creating a conceptual data model (CDM)?
+a) Select notation.
+b) Obtain sign-off.
+c) Select scheme.
+d) Complete initial corporate data.
+e) Incorporate enterprise terminology.
+
+Question: Which of the following is NOT a notation form for a relational modeling scheme?
+a) Information Engineering (IE).
+b) Integration Definition for Information Modeling (IDEFIX).
+c) Barker Notation.
+d) Chen.
+e) UML.
+
+Question: A compound key a composite key for which each attribute that makes up the key is a foreign key in its own right.
+a) True
+b) False
+
+Question: Which of the following is a deliverable in the data storage and operations context diagram?
+a) Data architecture.
+b) Database technology evaluation criteria.
+c) Data models.
+d) Service level agreements.
+e) Data requirements.
+
+Question: Which of the following statements concerning spatial databases is NOT correct?
+a) Aspatial database is optimized to store and query data that represents objects defined in a geometric space.
+b) Spatial database systems use spatial indexes to quickly look up values and speed up database operations.
+c) A spatial database can perform one or more spatial operations.
+d) In a spatial database, spatial predicates allow true/false queries about spatial relationships between geometries.
+e) Spatial database systems use key-value pairs.
+
+Question: Data retention planning should be part of the physical database design.
+a) True
+b) False
+
+Question: Which of the following database access controls is NOT part of DBAs primary responsibility for controls that enable access to the data.
+a) Controlled environment for data assets that includes network roles and permissions management.
+b) Designing user entitlement profiles that allow the business to function smoothly while following relevant restrictions.
+c) Physical security of data assets and monitoring the defined protocols.
+d) Continuous monitoring of the critical database servers.
+e) Maintaining information security by access controls, database auditing etc.
+
+Question: In the context of Change Data Capture (CDC), data versioning, which evaluates columns thatidentify rows that have changed, is the only method to detect and collect changes.
+a) True
+b) False
+
+Question: Which of the following recovery types is described by ‘restore the system as quickly as possible in order to minimize delays or shut downs’?
+a) Immediate recovery.
+b) Critical recovery.
+c) Non-critical recovery.
+d) Instant data recovery.
+e) None of the above.
+Question: Which of the following database terms is described as ‘an execution of database software controlling access to a certain area of storage’?
+a) Database
+b) Node
+c) Database abstraction
+d) Instance
+e) Schema
+
+Question: Federated databases are best for heterogeneous and distributed integration projects.
+a) True
+b) False
+
+Question: ACID is the diametric opposite of BASE-type systems. Which of the following is NOT a characteristic of a BASE-type system?
+a) Store dissimilar data.
+b) Key-value stores.
+c) Row/column.
+d) Open-source.
+e) Automatically spreads data across commodity servers (scaling).
+
+Question: Which of the following test environments is used to test functionality against requirements?
+a) Quality Assurance Testing (QA).
+b) Integration testing.
+c) User acceptance testing.
+d) Performance testing.
+e) Non-functional testing
+
+Question: Data Stewards are responsible for evaluating and determining the appropriate confidentiality level for data based on the organization’s classification scheme.
+a) True
+b) False
+
+Question: Lack of automated monitoring represents serious risks. Which of the following is an example of such a risk?
+a) Regulatory risk.
+b) Risk of reliance on inadequate native audit tools.
+c) Detection and recovery risk.
+d) Administrative and audit duties risk.
+e) All of the above.
+
+Question: Which of the following masking methods is described by ‘remove data that should not be present in a test system’?
+a) Substitution
+b) —Nulling or deleting
+c) Encryption
+d) Shuffling
+e) Key masking
+
+Question: In penetration testing (‘pen testing’), an ethical hacker, always hired from outside the organization, attempts to break into the system from outside, acting as if he/she was a malicious hacker.
+a) True
+b) False
+
+Question: Which of the following in the context of data security is described as ‘the first line of defense against bad actors’?
+a) Device security.
+b) Facility security.
+c) Credential security.
+d) User ID standards for email systems.
+e) Electronic communication security.
+
+Question: RACI matrices help clarify roles, the separation of duties, and responsibilities of different roles, excluding their security obligations.
+a) True
+b) False
+
+Question: Which of the following is a deliverable in the data security context diagram?
+a) Data security architecture.
+b) Regulatory requirements.
+c) Enterprise architecture standards.
+d) Enterprise data model.
+e) Business rules and processes.
+
+Question: Which of the following is NOT a processing step in the process of risk reduction?
+a) Identify and classify sensitive data assets.
+b) Locate sensitive data throughout the enterprise.
+c) Mask data to conform the requirements.
+d) Determine how each asset needs to be protected.
+e) Identify how this information interacts with business owners.
+
+Question: Which of the following is NOT a guiding principle for data security in an organization?
+a) Reduce risk by reducing exposure.
+b) Collaboration.
+c) Enterprise approach.
+d) Clear accountability.
+e) Build with reuse in mind.
+
+Question: Which of the following is NOT a confidentiality classification level?
+a) Internal use only.
+b) Regulated use.
+c) Confidential.
+d) Restricted confidential.
+e) Registered confidential.
+
+Question: Which of the following is NOT a part of Data Integration metrics?
+a) Availability
+b) Volume
+c) Speed
+d) Value
+e) Costs
+
+Question: Which of the following statements is correct?
+a) Two systems that are tightly coupled usually have an asynchr
+b) Two systems that are loosely coupled usually have a synchro!
+c) When systems are tightly coupled, the availability is more assured than when systems are loosely coupled.
+d) Where the systems are loosely coupled, replacement of systems in the application inventory can theoretically be performed without rewriting the systems with which they interact.
+e) Service Oriented Architecture using an Enterprise Service Bus is an example of a tightly coupled data interaction design pattern.
+
+Question: Since most integration projects involve a significant amount of data, the most efficient means of conducting analyses is to use a data profiling tool.
+a) True
+b) False
+
+Question: Which of the following is NOT an example of transformation as part of the ETL process?
+a) Format change.
+b) Structure change.
+c) Semantic conversion.
+d) Sharding.
+e) Re-ordering.
+
+Question: Which of the following is NOT a governance-driven management routine in the context of data integration and interoperability?
+a) Mandated review of models.
+b) Perform readiness assessment.
+c) Auditing of metadata.
+d) Gating of deliverables.
+e) Required approvals for changes to transformation rules.
+
+Question: ????
+exchanged.
+a) True
+b) False
+
+Question: Which of the following is an input in the Data Integration and Interoperability context diagram?
+a) Data semantics.
+b) Thresholds and alerts.
+c) Data exchange specifications.
+d) Data services.
+e) Data access agreements.
+
+Question: Batch data integration orchestration is usually triggered by an event.
+a) True
+b) False
+
+Question: Which of the following is NOT a Data Integration and Interoperability concept?
+a) Enterprise service bus (ESB).
+b) Enterprise application integration (EAI).
+c) Service-based architecture (SBA).
+d) Service-oriented architecture (SOA).
+e) Complex event processing (CEP).
+
+Question: ????
+Adeltais a set of data changed from a point of time.
+a) True
+b) False
+
+
+Question: Which of the following statements is correct?
+a) A flat taxonomy has relationships among the set of controlled categories.
+b) A hierarchical taxonomy is a tree structure where nodes are related by a rule.
+c) A facet taxonomy looks like a snowflake where each node is associated with another node.
+d) Anetwork taxonomy uses just facet structures.
+e) None of the above.
+
+Question: Which characteristic is correct concerning well-prepared records?
+a) Content
+b) Context
+c) Timeliness
+d) Structure
+e) All of the above
+
+Question: EDRM stands for Enterprise Discovery Reference Model.
+a) True
+b) False
+
+Question: What is the first phase in the EDRM process of e-discovery?
+a) Identification
+b) Processing
+c) Presentation
+d) Production
+e) Preservation & collection
+
+Question: The Information Architecture and the content strategy together describe the ‘what’ (what content) will be managed in a system.
+a) True
+b) False
+
+Question: Which of the following is NOT an activity related to content lifecycle management?
+a) Backup and recovery.
+b) Publish and deliver content.
+c) Manage versioning and control.
+d) Capture records and content.
+e) Manage retention and control.
+
+Question: ????
+a) XML provides a language for representing both structured and unstructured data and information.
+b) RDF (Resource Description Framework) uses JSON as its encoding syntax.
+c) JSON is an open, light weight standard format with a language-dependent text format.
+d) Unstructured data cannot be stored in a relational DBMS BLOB or in XML.
+e) Either XML or JSON content cannot be returned using REST technology.
+
+Question: Which of the following is NOT an information governance maturity level as defined by ARMA Int. along with GARP?
+a) Sub-standard
+b) In development
+c) Managed
+d) Proactive
+e) Transformational
+
+Question: Which of the following is a deliverable in the document and the content management context diagram?
+a) Content repository.
+b) Social media stream.
+c) IT strategy.
+d) Legal retention requirements.
+e) Business strategy.
+
+
+Question: Which of the following is described by ‘provides data content classifications for a given concept area’?
+a) Ontology
+b) Thesaurus
+c) Data model
+d) Syntax
+e) Taxonomy
+
+Question: Which of the following activities is a basic step in planning for master data management?
+a) Identify candidate sources that will provide a comprehensive view of the Master Data entities.
+b) Develop rules for accurate matching and merging of entity instances.
+c) Establish an approach to identify and restore inappropriate matched and merged data.
+d) Establish an approach to distribute trusted data to systems across the enterprise.
+e) All of the above.
+
+Question: Which of the following statements concerning entity resolution is NOT correct?
+a) Entity resolution is the process of determining whether two references to real world objects refer to the same objects or to different objects.
+b) Entity resolution refers to identifying and eliminating duplicate or redundant records within a certain dataset.
+c) Entity resolution is a decision-making process.
+d) Entity resolution is critical to MDM, as the process of matching and merging records enables the construction of the master data set.
+e) Entity resolution includes a set of activities that enable the identity of entity instances and the relationship between entity instances.
+
+Question: Which of the following refers to the final phase (activity) in the reference data change request process?
+a) Receive change request.
+b) Identify impact.
+c) Identify stakeholder.
+d) Update and inform (if applicable).
+e) Decide and communicate.
+
+Question: Two references that do not represent the same entity and are linked with a single identifier are called false-negatives.
+a) True
+b) False
+
+
+Question: Which of the following statements is NOT a critical activity in the lifecycle management process for master data management?
+a) Balancing local data needs with enterprise data needs, including support and maintenance.
+b) Identifying multiple instances of the same entity represented within and across data sources.
+c) Reconciling and consolidating data across sources to provide a master record or the best version of the truth. 
+d) Identifying improperly matched or merged instances and ensuring they are resolved and correctly associated with identifiers.
+e) Enforcing the use of master data values within the organization.
+
+Question: Master Data Management (MDM) entails control over defined domain values and their definitions.
+a) True
+b) False
+
+Question: Which of the following types of match rules is described by ‘identify and cross-reference records that appear to relate to a master record without the content of the cross-referenced record’?
+a) Duplicate identification match rules.
+b) Match link rules.
+c) Profile match rules.
+d) Match-merge rules.
+e) None of the above.
+
+Question: Which of the following characteristics of master data is specific in comparison with reference data?
+a) Non-volatile.
+b) Availability of accurate and current values.
+c) Lownumber of features per data area.
+d) Lower costs.
+e) No metadata required.
+
+Question: Within a trusted source, records that represent the most accurate data about entity instances are known as golden records.
+a) True
+b) False
+
+Question: Which of the following is NOT an activity to monitor data movement?
+a) Show how data is used and shared.
+b) Show effectiveness of data ingestion.
+c) Show availability of data.
+d) Denote latency of data values.
+e) Determine the values of business rules.
+
+Question: Typically, OLAP tools have both a server component and an end-user client-facing component installed on the desktop, or available on the web.
+a) True
+b) False
+
+Question: In which of the following do Inmon and Kimball differ in their thoughts about data warehouses?
+a) Data warehouses store data from other systems.
+b) Data warehouses make data accessible and usable for analysis.
+c) Data warehouses are subject-oriented.
+d) Data warehouses serve many purposes.
+e) The act of storage includes organizing the data in ways that increase its value.
+
+Question: The enterprise data warehouse bus matrix can be used to represent the long-term data content requirements, independent of technology.
+a) True
+b) False
+
+Question: Which of the following is NOT an implementation guideline in the context of risk assessment in data warehouse implementations?
+a) Define data sensitivity and security constraints.
+b) Define isolated staging area and storage areas.
+c) Secure resources.
+d) Perform tool selection.
+e) Create an ingestion process to evaluate and receive source data.
+
+Question: Which change data method is described by ‘source system changes are published as (near) real- time messages’ in the context of Change Data Capture?
+a) Time stamp delta load.
+b) Log table delta load.
+c) Database transaction log.
+d) Message delta.
+e) Fullload.
+
+Question: Trickle feeds execute batch loads on a frequent schedule (e.g. hourly, every 5 minutes etc.) or when a threshold is reached.
+a) True
+b) False
+
+Question: ????
+a) Start with the business goals and strategy.
+b) Identify and scope the business areas.
+c) Identify and interview the appropriate people.
+d) Define the operational requirements as input for Service Level Agreements.
+e) Capture the specific questions they are asking now and wanted to ask of the data.
+
+Question: Which of the following is an input in the data warehousing and business intelligence context diagram?
+a) Data products.
+b) Business requirements.
+c) Lineage directory.
+d) Release plan.
+e) Bl activity monitoring.
+
+Question: Which of the following Corporate Information Factory (CIF) components is described by ‘is an integrated database of operational data’?
+a) Data warehouse.
+b) Data mart.
+c) Operational data store (ODS).
+d) Staging area.
+e) All the above.
+
+Question: Multi-dimensional Online Analytical Processing (MOLAP) is a combination of HOLAP and ROLAP.
+a) True
+b) False
+
+Question: ISO/IEC 11179 provides a framework for defining a metadata registry. It is designed to enable metadata-driven data exchange, based on exact definitions of data, beginning with data elements.
+a) True
+b) False
+
+Question: Which of the following statements is NOT correct?
+a) Adata dictionary defines the structure and contents of data sets.
+b) Adiata dictionary describes the content of databases along with sizing information, software versions and other metadata attributes.
+c) Data dictionaries are embedded in database tools for the creation, operation, and manipulation of data contained in them.
+d) Data dictionaries can describe in business terminology what data elements are available to the community.
+e) Adiata dictionary can help ensure that information is not lost when physical structures are deployed in production.
+
+Question: A centralized metadata architecture consists of a single metadata repository that contains copies of metadata from various sources.
+a) True
+b) False
+
+Question: Which of the following file types is NOT used and produced during the scanning of metadata repositories and further integration and loading?
+a) Control files.
+b) User access files.
+c) Log files.
+d) Reuse files.
+e) Temporary and backup files.
+
+Question: Which of the following activities refers to ‘stitching’ in the context of data lineage?
+a) Connecting the pieces of data lineage.
+b) Uncovering information about how data flows through an organization.
+c) Understanding the content and structure of data.
+d) Providing zoom-in/zoom-out capabilities to show data element lineage.
+e) Designating a metadata repository as a central point for consolidating data.
+
+Question: The majority of business metadata is generated as the data is processed.
+a) True
+b) False
+
+Question: Which of the following is an input in the metadata management context diagram?
+a) Metadata strategy.
+b) Data architecture.
+c) Data lineage.
+d) Metadata standards.
+e) Impact analysis.
+
+Question: Which metadata type describes details of the processing and accessing of data?
+a) Technical metadata.
+b) Administrative metadata.
+c) Business metadata.
+d) Operational metadata.
+e) None of the above.
+
+Question: Which of the following is a NOT a limitation of a centralized repository?
+a) Maintenance can be costly.
+b) High availability.
+c) Necessity of complex processes to update the metadata.
+d) Extraction can require custom modules of middleware.
+e) Validation and maintenance of customized code.
+
+Question: Which of the following functionality-focused requirements is described by ‘how frequently metadata attributes and sets will be updated’?
+a) Volatility
+b) Synchronization
+c) History
+d) Structure
+e) Maintenance
+
+Question: The deliverables from a risk assessment into the context of metadata include a strategy and a roadmap.
+a) True
+b) False
+
+Question: Which of the following activities in the context of a business glossary is performed by a technical user?
+a) Use the business glossary to understand the terminology and the data.
+b) Use the business glossary to manage the lifecycle of terms.
+c) Enhance the enterprise knowledge by associating data assets with glossary terms.
+d) Raise terminology and issues and help in resolving difference across the organization.
+e) Use the business glossary to make architecture, systems design and impact analysis.
+
+Question: Metadata for unstructured data includes the categories of descriptive metadata and administrative metadata but NOT structural metadata.
+a) True
+b) False
+
+Question: Data quality rules and standards are a critical form of metadata. To be effective they need to be managed like metadata.
+a) True
+b) False
+
+Question: Which of the following is NOT part of a high-level category of data quality metrics when measuring and reporting on quality?
+a) Level of quality.
+b) Conformance with service levels.
+c) Metadata rules.
+d) Data quality trends.
+e) Return on investment.
+
+Question: Which of the following is described by ‘rules that indicate the characteristics associated with expectations for accessibility and availability of data’ in the context of data quality business rules?
+a) Timeliness validation.
+b) Accuracy verification.
+c) Mapping conformance.
+d) Range conformance.
+e) Definition conformance.
+
+Question: Data cleansing transforms data to make it conform to data standards and domain rules.
+a) True
+b) False
+
+Question: Which of the following concepts has no relationship with the data quality dimension accuracy?
+a) Valid values control.
+b) Agree with real world.
+c) Precision of data values.
+d) Values conform to business rules.
+e) Values conform to other data-type specifications.
+
+Question: Failure to enforce referential integrity is an example of?
+a) Issues caused by lack of leadership.
+b) Issues caused by data entry processes.
+c) Issues caused by data processing functions.
+d) Issues caused by system design.
+e) Issues caused when fixing issues.
+
+Question: Thomas Red defined three general categories of Data Quality: data model, data values, and representation. Which of the following is NOT a dimension in the category ‘data values’?
+a) Accuracy
+b) Completeness
+c) Currency
+d) Consistency
+e) Format precision
+
+Question: Pattern-based parsing can automate the recogniti d subsequent standardization of meaningful value components.
+a) True
+b) False
+
+Question: Which of the following is NOT a part of high-level categories of data quality metrics?
+a) Levels of quality.
+b) Data quality rule thresholds.
+c) Data quality trends.
+d) Data quality plan roll-out.
+e) Return on investment.
+
+Question: Which of the following data quality dimensions is related to the concept ‘retention’?
+a) Accessibility
+b) Precision
+c) Privacy
+d) Timeliness
+e) Completeness
+
+Question: Data Veracity, one of the Vs of Big Data, is similar to Data Quality.
+a) True
+b) False
+
+Question: Which of the following is a correct view description of predictive analytics?
+a) Hindsight
+b) Insight
+c) Foresight
+d) Oversight
+e) None of the above
+
+Question: Which of the following is NOT a technique for data and text mining?
+a) Profiling
+b) Association
+c) Clustering
+d) Data minimization
+e) Data reduction
+
+Question: Predictive analytics is the sub-field of unsupervised learning where users attempt to model data elements and predict future outcomes through the evaluation of probability estimates.
+a) True
+b) False
+
+Question: Both supervised and unsupervised techniques can be used for unstructured text analytics.
+a) True
+b) False
+
+Question: Which of the following is NOT correct in the context of MPP shared-nothing database technologies?
+a) MPP stands for Massively Parallel Processing.
+b) In MPP databases the data is portioned.
+c) This type of computing architecture is not scalable.
+d) There is no disk sharing or memory contention.
+e) This technology enables in-database analytical functions.
+
+Question: Which of the following statements refers to Data Management Maturity Assessment (DMMA)?
+a) It describes how to plan for and successfully move through the cultural changes that are necessary to embed effective data management practices in an organization.
+b) It provides best practices and considerations for organizing data management teams and enabling successful data management practices.
+c) It outlines an approach to evaluating and improving an organization’s data management capabilities.
+d) It includes the planning, implementation and control processes required to manage decision support data.
+e) It describes the technologies and business processes that emerge as the ability to collect and analyze data in large and diverse datasets.
+
+Question: Which of the following is a Data Management Maturity Assessment (DMMA) framework?
+a) CMMI-DMM developed by Capability Maturity Model Institute (CMMI).
+b) DCAM (Data Management Capability Assessment Model) developed by EDM Council.
+c) IBM’s Data Governance Council Maturity Model.
+d) Gartner’s Enterprise Information Management Maturity Model.
+e) All of the above.
+
+Question: Which of the following is NOT a criteria for selecting a Data Management Maturity (DMM) framework?
+a) Accessibility
+b) Repeatable
+c) Extensible and flexible
+d) Prescriptive
+e) Technology neutral
+
+Question: The DAMA-DMBOK can be used to prepare for, or establish criteria for, a Data Management Maturity Assessment (DMMA).
+a) True
+b) False
+
+Question: Which of the following is an input in the data management maturity assessment context diagram?
+a) Ratings and ranks.
+b) Readiness assessment.
+c) Roadmap.
+d) Benchmarks.
+e) Executive briefings.
+
+Question: Which of the following statements is NOT correct?
+a) In a decentralized model, data management responsibilities are distributed across different lines of business and IT.
+b) In a networked model more formality is established by the RACI-model through a documented series of connections and accountabilities.
+c) In a centralized model there are no organizational changes required.
+d) Both a network model and a decentralized model benefit from a flat structure.
+e) In a centralized model everything is owned by the Data Management organization.
+
+Question: Generally, a Chief Data Officer (CDO) is on the IT-side and the Chief Information Officer (CIO) is on the business-side.
+a) True
+b) False
+
+Answers
+
+Question: Which of the following statements is NOT a Data Management principle?
+a) Data is an asset with unique properties.
+b) Managing data means managing the quality of data.
+c) It takes metadata to manage data.
+d) Different types of data have different lifecycle characteristics.
+e) Abalance between strategic and operational needs is not required.
+Topic: Data Management
+Chapter: 1
+Explanation: Answer ‘e’ is the correct answer; Like other management processes a balance between strategic and operational needs is also required for data management. (paragraph 2.4)
+
+Question: Value is the difference between the cost of a thing and the benefit derived fr hat thing, and for data is more complicated to calculate.
+a) True
+b) False
+Explanation: Statement is false; It is more complicated because neither the costs nor the benefits of data are standardized. (paragraph 2.5.2)
+
+Question: Which of following statements is NOT correct in the context of the visuals of DAMA’s Data Management framework?
+a) The DAMA Wheel defines the set of Data Management knowledge areas.
+b) The environmental factors hexagon puts goals and principles in the center.
+c) The Context Diagram presents the details within each knowledge area.
+d) Inthe Data Management framework, the relationship between the different knowledge areas is described.
+e) The environmental factors hexagon shows the relationship between people, process and technology.
+Topic: Data Management
+Chapter: 1
+Explanation: Answer ‘d’ is the correct answer; In the current DAMA -DMBOK framework the relationship between knowledge areas is not described. There are efforts on-going to introduce this important description. (paragraph 3.3)
+
+Question: The data lifecycle is based on the product lifecycle.
+a) True
+b) False
+Topic: Data Management
+Chapter: 1
+Explanation: Statement is true; It is stated in paragraph 2.5.9.
+
+Question: Which of the following knowledge areas is described as ‘the process of discovering, analyzing, representing, and communicating data requirements’?
+a) Data governance.
+b) Data architecture.
+c) Document and content management.
+d) Data modeling and design.
+e) Data warehousing and business intelligence.
+Topic: Data Management
+Chapter: 1
+Explanation: Answer ‘a’ is correct; All the knowledge areas are described in paragraph 4.
+
+Question: Which of the following is a core concept of Data Handling Ethics?
+a) Impact on people.
+b) Potential for misuse.
+c) Economic value of data.
+d) The data is expected to be complete and accurate.
+e) All of the above.
+Topic: Data Handling Ethics
+Chapter: 2
+Explanation: Answer ‘e’ is the correct answer; The ethics of data handling is centered on these core concepts. (paragraph 1)
+
+Question: Which of the following is a deliverable in the data handling ethics context diagram?
+a) Business strategy and goals.
+b) Business culture.
+c) Regulations.
+d) Ethical data handling strategy.
+e) Existing corporate policies.
+Topic: Data Handling Ethics
+Chapter: 2
+Explanation: Answer ‘d’ is the correct answer; The others are inputs in the data handling ethics context diagram. (paragraph 1)
+
+Question: Data minimization is described as ‘Data must be kept in a form that permits identification of data subjects (individuals) for the purposes for which the personal data was processed.’
+a) True
+b) False
+Topic: Data Handling Ethics
+Chapter: 2
+Explanation: Statement is false; This is the description of storage minimization. 
+
+Question: Data minimization is about limitation to what is necessary in relation to the purpose.
+a) Timing.
+b) Misleading visualizations.
+c) Unclear definitions or invalid comparisons.
+d) Hunch and search.
+e) All the above.
+Topic: Data Handling Ethics
+Chapter: 2
+Explanation: Answer ‘e’ is the correct answer; Answers a, b, c, and d are correct; even ‘hunch and search’. That is a specific type of bias. And bias also violates the ethical use of data. (paragraph 3.4)
+
+Question: What does the ethical risk model in a sampling project NOT include?
+a) Identification.
+b) Behavior capture.
+c) Bl/Analytics/Data Science.
+d) Data Governance.
+e) Results.
+Topic: Data Handling Ethics
+Chapter: 2
+Explanation: Answer ‘a’ is the correct answer; Data Governance sets the standards and policies, and provides oversight of data handling practices; it is not a part of the ethical risk model. (paragraph 3.5.4)
+
+Question: Which of the following is an input in the Data Governance and Stewardship context diagram?
+a) Data Governance scorecard.
+b) Data maturity assessment.
+c) Data strategy.
+d) Business glossary.
+e) Operating framework.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘b’ is the correct answer; The others are deliverables in the data governance and stewardship context diagram. (paragraph 1)
+
+Question: Which driver for Data Governance is focusing on improving processes (instead of reducing risks)?
+a) Data security.
+b) Privacy.
+c) General risk management.
+d) Regulatory compliance.
+e) All of the above.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘d’ is the correct answer; Drivers for Data Governance focus on reducing risk or improving processes. The others focus on reducing risks. (paragraph 1.1)
+
+Question: Which of the following statements describes a Data Governance Council?
+a) The primary and highest authority organization for data governance in an organization.
+b) Manages the data governance initiatives.
+c) Ongoing focus on enterprise-level data definitions and data management standards across all knowledge areas.
+d) Communities of interest focused on one or more specific subject areas or projects.
+e) Adepartmental data governance council in large organizations.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘b’ is the correct answer; All other answers describe a Data Governance Body, but answer b describes a Data Governance Council. (paragraph 1.3.2)
+
+Question: The first activity to be performed in the implementation of Data Governance is?
+a) Develop Data Governance strategy.
+b) Perform readiness assessment.
+c) Perform discovery and business alignment.
+d) Define Data Governance for the organization.
+e) Develop organizational touchpoints.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘d’ is the correct answer; An organization must firstly define Data Governance that supports the organization’s business strategy and goals. All the others are activities in the implementation of Data Governance.(paragraph 2)
+
+Question: A data-centric organization values data as an asset and manages data through all phases of its lifecycle.
+a) True
+b) False
+Topic: Data Governance
+Chapter: 3
+Explanation: Statement is true; It is stated in paragraph 1.3.1. And data is no longer a by-product.
+
+Question: What is a synonym for a trustee?
+a) Data privacy officer.
+b) Data steward.
+c) Chief Information Security Officer (CISO).
+d) Stakeholder.
+e) Data owner.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘b’ is the correct answer. Trustee is a synonym for Data Steward in the context of a Data Governance organization. Custodian can also be used here. (paragraph 1.3.4)
+
+Question: Which of the following statements is NOT correct in the context of Data Governance?
+a) Data policies support standards.
+b) Data policies vary widely across organizations.
+c) Data policies describe the ‘what’.
+d) Data policies describe the ‘how’.
+e) Data policies are directives that codify principles and management intent into fundamental rules.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘d’ is the correct answer; The ‘how’ is described by standards and procedures. The other statements are correct for data policies. (paragraph 1.3.6).
+
+Question: Which of the following types of data steward is described by ‘have oversight of a data domain across business functions’?
+a) Enterprise data steward.
+b) Chief data steward.
+c) Executive data steward.
+d) Business steward.
+e) Technical data steward.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘a’ is the correct answer; All the data steward descriptions can be found in paragraph 1.3.5.
+
+Question: Which of the following is NOT included when performing a readiness assessment?
+a) Capacity to change.
+b) Monitoring controls that detect unexpected events.
+c) Data management maturity.
+d) Collaborative readiness.
+e) Business alignment.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘b’ is the correct answer; Monitoring controls that detect unexpected events is part of a data security (chapter 7, paragraph 1.3.6.2). The others are correct and can be found in paragraph 2.2.
+
+Question: A business case must be adjusted periodically to reflect the changing priorities and financial realities of the organization.
+a) True
+b) False
+Topic: Data Governance
+Chapter: 3
+Explanation: Statement is true; a rigid business case can jeopardize a successful implementation of a Data Governance program. Also a roadmap should not be rigid. (paragraph 4.2)
+
+Question: Which principle for data asset accounting is described as ‘value the data as an asset at a level that makes the most sense, or is the easiest to measure’?
+a) Value Principle.
+b) Level of Valuation Principle.
+c) Risk Principle.
+d) Going Concern Principle.
+e) Quality Principle.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘b’ is the correct answer; All these mentioned principles are Generally Accepted Information Principles. Notice the difference with value principle. (paragraph 1.3.7)
+
+Question: Which of the following is NOT an example of touch points that support the alignment a cohesiveness of enterprise data governance in areas outside the direct authority of the Chief Data Officer?
+a) Procurement and contracts.
+b) Regulatory compliance.
+c) Budget and funding.
+d) System development lifecycle framework.
+e) Business alignment assessment.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘e’ is the correct answer; Business alignment assessment is an activity when performing a readiness assessment.(paragraph 2.2) The others are correct and can be found in paragraph 2.4.
+
+Question: In a change management process, communications is key. Which of the following is NOT related to communications in this context?
+a) Implementing data management training.
+b) Promoting the value of data assets.
+c) Documenting stakeholder viewpoints and resolution alternatives.
+d) Monitoring and acting on feedback about data governance activities.
+e) Implementing new metrics and KPIs for realignment to support behaviors.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘c’ is the correct answer; Documenting stakeholder viewpoints is more about data issue management and organizational change management. (paragraph 2.9 and 2.10)
+
+Question: Which of the following is NOT a way to measure the value of data for an organization?
+a) Replacement cost.
+b) Risk cost.
+c) Selling data
+d) Market value.
+e) Total cost of ownership.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘e’ is the correct answer. TCO, or actual cost, quantifies the cost of the purchase across the product’s entire lifecycle and not the value of the data. The others are ways to measure value of data (data asset valuation). (paragraph 1.3.7)
+
+Question: When constructing an organization’s operating model, the impact of regulation is not relevant.
+a) True
+b) False
+Topic: Data Governance
+Chapter: 3
+Explanation: Statement is false. Impact of regulation must always be considered. There may be also links to risk management group and legal group. (paragraph 2.6)
+
+Question: Which column in the Zachman Framework refers to ‘entities used to build the architecture’?
+a) Where
+b) Who
+c) What
+d) When
+e) How
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘c’ is the correct answer; ‘What’ is the correct one that refers to ‘entities used to build the architecture’. The other column descriptions can be found in paragraph 1.3.2.1.
+
+Question: Data and enterprise architecture deal with complexity from two viewpoints: quantity-oriented and innovation-oriented.
+a) True
+b) False
+Topic: Data Architecture
+Chapter: 4
+Explanation: Statement is false; The two viewpoints are quality-oriented and innovation-oriented, not quantity-oriented. (paragraph 2)
+
+Question: Which of the following is NOT an Enterprise Data Architecture project-related activity?
+a) Define scope.
+b) Choose methodology.
+c) Implement.
+d) Design.
+e) Understand business requirements.
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘b’ is the correct answer; Choosing a methodology is not a specific Enterprise Data Architecture activity, but a broader project/program choice. (paragraph 2.1.3)
+
+Question: Architecture designs can be aspirational or future-looking, implemented and active, or plans for retirement. Each topic must be well-documented. Which of the following refers to ‘products expected to be available for use in the next 2+ years’?
+a) Current
+b) Deployment period
+c) Strategic
+d) Retirement
+e) Containment
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘c’ is the correct answer; Because of the period of 2+ years, the correct answer is ‘strategic’. All the other answers refer to lifecycle projections. (paragraph 4.1)
+
+Question: Which of the following development methodologies is described by ‘learn and construct in gradual steps, creates a prototype based on vague overall requirements’?
+a) Waterfall
+b) Agile
+c) DevOps
+d) Lean
+e) Incremental
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer 4 is the correct answer; The other answers are also development methodologies with different characteristics.
+Question: Data architecture artifacts are usually captured within development projects, and then standardized and managed by data architects.
+a) True
+b) False
+Topic: Data Architecture
+Chapter: 4
+Explanation: Statement is true; It is stated in paragraph 5. The first projects in a program have larger portions of Data Architecture, consequently there are not many artifacts available to reuse. (paragraph 5)
+
+Question: Which of the following is NOT a Data Architecture governance activity?
+a) Overseeing projects.
+b) Managing architectural designs, lifecycle and tools.
+c) Defining standards.
+d) Managing the availability of data thro ut the data lifecycle.
+e) Creating data-related artifacts.
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘b’ is correct; This is a goal of data storage and operations. The others are Data Architecture governance activities. (paragraph 6)
+
+Question: Which of the following is an input in the data architecture context diagram?
+a) Implementation roadmap.
+b) Data flows.
+c) Enterprise data model.
+d) Data value chains.
+e) Enterprise Architecture.
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘e’ is the correct answer; The others are deliverables in the data architecture context diagram. (paragraph 1.2)
+
+Question: Which of the following is NOT an architecture domain?
+a) Elements
+b) Dependencies
+c) Reliability
+d) Roles
+e) Purpose
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘c’ is the correct answer. Reliability is about the availability of data. The other are architecture domains and are described in paragraph 1.3.1.
+Question: Identify data storage and processing is one of the goals of data architecture.
+a) True
+b) False
+Topic: Data Architecture
+Chapter: 4
+Explanation: Statement is true. It stated in paragraph 1.2.
+
+Question: Which of the following is NOT a deliverable of the data modeling process?
+a) Definitions.
+b) Initial data requirements.
+c) Diagram.
+d) Issues and outstanding questions.
+e) Lineage.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘b’ is the correct answer; Initial data requirements are input for the data modeling process. The other answers are deliverables and described in paragraph 2.1.
+
+Question: Forward engineering is the process of building a new application beginning with the
+requirements.
+a) True
+b) False
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Statement is true; This is stated in paragraph 2.2.1. Reverse engineering is the process of documenting an existing database. (paragraph 2.2.1)
+Question: Which of the following is NOT a designing principle for a DBA in database design?
+a) Resiliency
+b) Performance and ease of use
+c) Integrity
+d) Security
+e) Maintainability
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘a’ is the correct answer; Resiliency in databases is the measurement of how tolerant a system is to error conditions. The other answers are all designing principles and are part of the acronym PRISM in this context. The ‘R’ in PRISM refers to reusability. (paragraph 4.2)
+
+Question: In data modeling, what is the purpose of a surrogate key?
+a) It assures that a value in a specific column in a table is unique.
+b) It establishes relationships between tables/entities.
+c) It is an additional key that can be used in addition to the primary key to locate specificdata.
+d) It serves a technical function in a table, not visible to end users.
+e) It identifies the entity instance to which it belongs.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘d’ is the correct answer. Answer a describes a primary key. Answer b describes a foreign key. A secondary key is described in answer c. And finally answer e describes a candidate key. (paragraph 1.3.3.2.5)
+
+Question: Data model validation can be done by using a Data Model Scorecard.
+a) True
+b) False
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Statement is true. It is stated in paragraph 5.2.
+
+Questionb: From which entity category are order, complaint, and return examples?
+a) What
+b) When
+c) Where
+d) Why
+e) Measurement
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘d’ is correct. The entity categories are described in paragraph 1.3.3.1.
+
+Question: Which of the following is NOT a characteristic of the data vault?
+a) Detail-oriented.
+b) Uniquely linked set of normalized tables.
+c) Time-based.
+d) Best of breed between third normal form and star schema.
+e) Lowscalability.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘e’ is correct. A data vault is especially designed to be scalable. The others are characteristics of the data vault and are described in paragraph 1.3.4.5.1.
+
+Question: ????
+a) True
+b) False
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Statement is true. It is stated in paragraph 1.3.1. In DAMA-DMBOK it is defined this way. Keep in mind that in other contexts Software Development Lifecycle is used. For System Development hardware and software can be considered, for software development it is just software.
+
+Question: Which of the following normal forms is described by ‘ensures each entity has the minimal primary key and that every attribute depends on the complete primary’
+a) First normal form (1NF).
+b) Second normal form (2NF).
+c) Third normal form (3NF).
+d) Fourth normal form (4NF).
+e) Fifth normal form (SNF).
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer b is correct. All the answers are correct normal forms and described in paragraph 1.3.6.
+
+Question: In supertype partition, the supertype entity’s attributes are included as nullable columns into a table.
+a) True
+b) False
+Topic: Data Modeling and Design
+Chapter: 4
+Explanation: Statement is false; It is the description of subtype entity’s (paragraph 2.2.1.3.1). Supertype entity’s attributes are included in separate tables created for each subtype.
+
+Question: Which of the following is the first step when creating a conceptual data model (CDM)?
+a) Select notation.
+b) Obtain sign-off.
+c) Select scheme.
+d) Complete initial corporate data.
+e) Incorporate enterprise terminology.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘c’ is correct. Deciding which data scheme to use is the first step. The others are all steps in the process and are described in paragraph 2.2.1.1.
+
+Question: Which of the following is NOT a notation form for a relational modeling scheme?
+a) Information Engineering (IE).
+b) Integration Definition for Information Modeling (IDEFIX).
+c) Barker Notati
+d) Chen.
+e) UML.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: UML (Unified Modeling Language) is used for the notation of an object- oriented class model. The others are notations for a relational modeling scheme. The table with the notations can be found in paragraph 1.3.4.13, 
+
+Question: A compound key a composite key for which each attribute that makes up the key is a foreign key in its own right.
+a) True
+b) False
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Statement is true. A composite key is a key that consists of two or more attributes that together uniquely identify an entity occurrence and the compound key is key for which each attribute that makes up the key is a foreign key in its own right. It is created when two or more primary keys from different tables are present as foreign keys within an entity. (paragraph 1.3.3.3.2.1)
+
+Question: Which of the following is a deliverable in the data storage and operations context diagram?
+a) Data architecture.
+b) Database technology evaluation crit
+c) Data models.
+d) Service level agreements.
+e) Data requirements.
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘b’ is the correct answer; The others are inputs in the data storage and operations context diagram. (paragraph 1)
+
+Question: Which of the following statements concerning spatial databases is NOT correct?
+a) Aspatial database is optimized to store and query data that represents objects defined in a geometric space.
+b) Spatial database systems use spatial indexes to quickly look up values and speed up database operations.
+c) Aspatial database can perform one or more spatial operations.
+d) Ina spatial database, spatial predicates allow true/false queries about spatial relationships between geometries.
+e) Spatial database systems use key-value pairs.
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘e’ is the correct answer. This is about key-value pair databases.
+The other answers are correct statements about spatial database systems.
+(paragraph 1.3.8.3.2)
+
+Question: Data retention planning should be part of the physical database design.
+a) True
+b) False
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Statement is true. Retention requirements can affect capacity planning.
+(paragraph 1.3.10.7)
+
+Question: ??? 
+controls that enable access to the data?
+a) Controlled environment for data assets that includes network roles and permissionsmanagement.
+b) Designing user entitlement profiles that allow the business to function smoothly whilefollowing relevant restrictions.
+c) Physical security of data assets and monitoring the defined protocols.
+d) Continuous monitoring of the critical database servers.
+e) Maintaining information security by access controls, database auditing etc.
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘b’ is the correct answer; This is the primary responsibility of the
+Security Compliance Manager (chapter 7, paragraph 2.3.5.3.1). The other
+answers are the primary responsibility of DBAs. (paragraph 2.2.3.2)
+
+Question: ???
+In the context of Change Data Capture (CDC), data versioning, which evaluates columns that
+identify rows that have changed, is the only method to detect and collect changes.
+a) True
+b) False
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Statement is false; Reading logs that document the changes is the other method to detect and collect changes. (paragraph 1.3.10.3)
+
+Question: Which of the following recovery types is described by ‘restore the system as quickly as possible in order to minimize delays or shut-downs’?
+a) Immediate recovery.
+b) Critical recovery.
+c) Non-critical recovery.
+d) Instant data recovery.
+e) None of the above.
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘b’ is the correct answer. The different recovery types are described in paragraph 1.3.10.6. Instant data recovery is a different type: it is about the operational recovery itself.
+
+Question: Which of the following database terms is described as ‘an execution of database software controlling access to a certain area of storage’?
+a) Database
+b) Node
+c) Database abstraction
+d) Instance
+e) Schema
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘a’ is the correct answer. The others are database terms too and the descriptions can be found in paragraph 1.3.1.
+
+Question: Federated databases are best for heterogeneous and distributed integration projects.
+a) True
+b) False
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Statement is true. It is stated in paragraph 1.3.4.2.1. A federated database is an example of a distributed database.
+
+Question: ACID is the diametric opposite of BASE-type systems. Which of the following is NOT a characteristic of a BASE-type system?
+a) Store dissimilar data.
+b) Key-value stores.
+c) Row/column.
+d) Open-source.
+e) Automatically spreads data across commodity servers (scaling).
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘c’ is the correct answer. Row/column is a characteristic of ACID type systems. The equivalent processing focus characteristic for BASE is wide- column stores. A wide-column store is a column-oriented DBMS and therefore a special type of NoSQL database.
+
+Question: ????
+a) Quality Assurance Testing (QA).
+b) Integration testing.
+c) User acceptance testing.
+d) Performance testing.
+e) Non-functional testi
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘a’ is the correct answer. All the answers are test types and are described in paragraph 1.3.7.2.2. And non-functional testing verifies the readiness of a system according to non-functional parameters which are never addressed by functional testing.
+
+Question: Data Stewards are responsible for evaluating and determining the appropriate confidentiality level for data based on the organization’s classification scheme.
+a) True
+b) False
+Topic: Data Security
+Chapter: 7
+Explanation: Statement is true. Besides other responsibilities, a data steward is also responsible for evaluating and determining the appropriate confidentiality levels, so the statement is true. (paragraph 2.3.5.1)
+
+Question: Lack of automated monitoring represents serious risks. Which of the following is an example of such a risk?
+a) Regulatory risk.
+b) Risk of reliance on inadequate native audit tools.
+c) Detection and recovery risk.
+d) Administrative and audit duties risk.
+e) All of the above.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘e’ is the correct answer. All the mentioned risks are correct.(paragraph 2.3.5.4.2)
+
+Question: Which of the following masking methods is described by ‘remove data that should not be present in a test system’?
+a) Substitution
+b) Nulling or deleting
+c) Encryption
+d) Shuffling
+e) Key masking
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘b’ is the correct answer. The different masking methods are described in paragraph 1.3.9.3.
+
+Question: In penetration testing (‘pen testing’), an ethical hacker, always hired from outside the organization, attempts to break into the system from outside, acting as if he/she was a malicious hacker.
+a) True
+b) False
+Topic: Data Security
+Chapter: 7
+Explanation: Statement is false; The ethical hacker can be from the organization itself or hired.
+Question: Which of the following, in the context of data security, is described as ‘the first line of defense against bad actors’?
+a) Device security.
+b) Facility security.
+c) Credential security.
+d) User ID standards for email systems.
+e) Electronic communication security.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘b’ is correct. All the data security types are described in paragraph 1.3.11.
+
+Question: RACI matrices help clarify roles, the separation of duties, and responsibilities of different roles, excluding their security obligations.
+a) True
+b) False
+Topic: Data Security
+Chapter: 7
+Explanation: Statement is false. The security obligations are included. RACI matrices are described in paragraph 5.4.
+
+Question: Which of the following is a deliverable in the data security context diagram?
+a) Data security architecture.
+b) Regulatory requirement.
+c) Enterprise architecture standards.
+d) Enterprise data model.
+e) Business rules and processes.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘a’ is the correct answer. The others are inputs in the data security context diagram. (paragraph 1)
+
+Question: ????
+a) Identify and classify sensitive data assets.
+b) Locate sensitive data throughout the enterprise.
+c) Mask data to conform the requirements.
+d) Determine how each asset needs to be protected.
+e) Identify how this information interacts with business owners.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘c’ is the correct answer. Masking data is the operational translation of some the findings of the process steps of risk reduction. The other answers are the process steps itself. The description can be found in paragraph 1.1.1.
+
+Question: Which of the following is NOT a guiding principle for data security in an organization?
+a) Reduce risk by reducing exposure.
+b) Collaboration.
+c) Enterprise approach.
+d) Clear accountability.
+e) Build with reuse in mind.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘e’ is the correct answer. This is a guiding principle for data storage and operations (chapter 6, paragraph 1.2). The other answers are guiding principles for data security and are described in paragraph 1.2.2.
+
+Question: Which of the following is NOT a confidentiality classification level?
+a) Internal use only.
+b) Regulated use.
+c) Confidential.
+d) Restricted confidential.
+e) Registered confidential.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘b’ is the correct answer. Regulated use is a result for a regulatory category. Here it is about security classifications (paragraph 2.3.2). The others are confidentiality levels as described in paragraph 1.3.12.1.
+
+
+Question: Which of the following is NOT a part of Data Integration metrics?
+a) Availability
+b) Volume
+c) Speed
+d) Value
+e) Costs
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘a’ is the correct answer; Value is not a data integration metric but more a result of a process. Value is defined as the usefulness of the data for an organization. (paragraph 6.3)
+
+Question: Which of the following statements is correct?
+a) Two systems that are tightly coupled usually have an asynchr interface.
+b) Two systems that are loosely coupled usually have a synchronous interface.
+c) When systems are tightly coupled, the availability is more assured than when systems are loosely coupled.
+d) Where the systems are loosely coupled, replacement of systems in the application inventory can theoretically be performed without rewriting the systems with which they interact.
+e) Service Oriented Architecture using an Enterprise Service Bus is an example of a tightly coupled data interaction design pattern.
+Topic: Data integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘d’ is the correct answer. In paragraph 1.3.7.1 the statements are described correctly. (paragraph 1.3.7.1)
+Question: Since most integration projects involve a significant amount of data, the most efficient means of conducting analyses is to use a data profiling tool.
+a) True
+b) False
+
+Topic: Data integration and Interoperability
+Chapter: 8
+Explanation: Statement is true; Data profiling tools can produce high-level statistics for pattern identification and perform an initial assessment of data quality characteristics. With a significant amount of data to profile, tools are a prerequisite to automate this process. (paragraph 3.6)
+
+Question: Which of the following is NOT an example of transformation as part of the ETL process?
+a) Format change.
+b) Structure change.
+c) Semantic conversion.
+d) Sharding.
+e) Re-ordering.
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘d’ is the correct answer. Sharding is the process where chunks are isolated and can be updated independently. It is replication and not transformation. The other answers are described in paragraph 1.
+
+Question: Which of the following is NOT a governance-driven management routine in the context of data integration and interoperability?
+a) Mandated review of models.
+b) Perform readiness assessment.
+c) Auditing of metadata.
+d) Gating of deliverables.
+e) Required approvals for changes to transformation rules.
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘b’ is correct. Perform readiness assessment is crucial for the planning of a Data Governance program. The other answers are governance-driven management routines as described in paragraph 6. Data sharing agreements stipulate the responsibilities and acceptable use of data to be exchanged.
+a) True
+b) False
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Statement is true. It is stated in paragraph 6.1.
+
+Question: ???
+a) Data semantics.
+b) Thresholds and alerts.
+c) Data exchange specifications.
+d) Data services.
+e) Data access agreements.
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘a’ is the correct answer; The other answers are all deliverables in the data integration and interoperability context diagram. (paragraph 1)
+
+Question: Batch data integration orchestration is usually triggered by an event.
+a) True
+b) False
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Statement is false. Real-time data orchestration is described. Batch data integration orchestration is usually coded in a scheduler. (paragraph 2.2.4)
+
+Question: Which of the following is NOT a data integration and interoperability concept?
+a) Enterprise service bus (ESB).
+b) Enterprise application integration (EAI).
+c) Service-based architecture (SBA).
+d) Service-oriented architecture (SOA).
+e) Complex event processing (CEP).
+Topic: Data integration and interoperability
+Chapter: 8
+Explanation: Answer ‘c’ is correct. The others are Dil architecture concepts and are described in paragraph 1.3.7. SBA has some relations with these concepts, but has a specific approach and is more similar to data warehouse architecture - a domain-centric approach.
+
+Question: ????
+Adeltais a set of data changed from a point of time.
+a) True
+b) False
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Statement is false; Described here is a snapshot. A delta is a set of changed data. (paragraph 1.3.2.1)
+
+Question: Which of the following statements is correct?
+a) A flat taxonomy has relationships among the set of controlled categories.
+b) A hierarchical taxonomy is a tree structure where nodes are related by a rule.
+c) A facet taxonomy looks like a snowflake where each node is associated with another node.
+d) Anetwork taxonomy uses just facet structures.
+e) None of the above.
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘b’ is the correct answer. The statements can be found in paragraph 1.3.2.6. A flat taxonomy has NO relationships, a facet taxonomy looks like a star not a snowflake, and a network taxonomy uses both facet structures and hierarchical structures.
+
+Question: Which characteristic is correct concerning well-prepared records?
+a) Content
+b) Context
+c) Timeliness
+d) Structure
+e)All ofthe above
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘e’ is the correct answer. All the answers are characteristics of well-prepared records. Also permanency is a characteristic in this context. (paragraph 1.3.3.2) EDRM stands for Enterprise Discovery Reference Model.
+a) True
+b) False
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Statement is false; EDRM stands for Electronic Discovery Reference Model, so statement is false. (paragraph 1.3.5)
+
+a) Identification
+b) Processing
+c) Presentation
+d) Production
+e) Preservation & collection
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘a’ is the correct answer; Identification is the first phase in the EDRM process as shown in figure 73 in paragraph 1.3.5. The other answers are phases in the EDRM process too.
+
+Question: The Information Architecture and the content strategy together describe the ‘what’ (what content) will be managed in a system.
+a) True
+b) False
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Statement is true, and stated in paragraph 1.3.6
+Question: Which of the following is NOT an activity related to content lifecycle management?
+a) Backup and recovery.
+b) Publish and deliver content.
+c) Manage versioning and control.
+d) Capture records and content.
+e) Manage retention and control.
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘b’ is the correct answer; Publish and deliver content is related to retrieval and use of the content, it is not part of managing the content lifecycle. (paragraph 2.3)
+Question: Which of the following statements is correct?
+a) XML provides a language for representing both structured and unstructured data and information.
+b) RDF (Resource Description Framework) uses JSON as its encoding syntax.
+c) JSON is an open, light weight standard format with a language-dependent text format.
+d) Unstructured data cannot be stored in a relational DBMS BLOB or in XML.
+e) Either XML or JSON content cannot be returned using REST technology.
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Statement ‘a’ is correct. RDF uses XML as its encoding syntax; JSON is language-independent, unstructured data can be stored and finally, XML and JSON content can be returned when using REST technology. (paragraph 3.4) 
+
+Question: ????
+along with GARP?
+a) Sub-standard
+b) In development
+c) Managed
+d) Proactive
+e) Transformational
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘c’ is the correct answer; In the ARMA model the third level is ‘Essential’ not ‘managed’. The other answers are defined levels in ARMA model (paragraph 5.1.1). ‘Managed’ is a defined level in the Capability Maturity Model (CMM) as used in DAMA-DMBOK (chapter 15, paragraph 1.3.1).
+
+Question: Which of the following is a deliverable in the document and content management context?
+a) Content repository.
+b) Social media stream.
+c) IT strategy.
+d) Legal retention requirements.
+e) Business strategy.
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘a’ is the correct answer; the other answer are inputs in the document and content management context diagram. (paragraph 1)
+
+Question: Which of the following is described by ‘provides data content classifications for a given concept area’?
+a) Ontology
+b) Thesaurus
+c) Data model
+d) Syntax
+e) Taxonomy
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘e’ is the correct answer. It is stated in paragraph 1.3.2.9.
+
+Question: Which of the following activities is a basic step in planning for master data management?
+a) Identify candidate sources that will provide a comprehensive view of the Master Dataentities.
+b) Develop rules for accurate matching and merging of entity instances.
+c) Establish an approach to identify and restore inappropriate matched and merged data.
+d) Establish an approach to distribute trusted data to systems across the enterprise.
+e) All of the above.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘e’ is the correct answer; The activities a, b, c, and d are all basic steps for planning master data management. (paragraph 1.3.3.3)
+Question: Which of the following statements concerning entity resolution is NOT correct?
+a) Entity resolution is the process of determining whether two references to real worldobjects refer to the same objects or to different objects.
+b) Entity resolution refers to identifying and eliminating duplicate or redundant recordswithin a certain dataset.
+c) Entity resolution is a decision-making process.
+d) Entity resolution is critical to MDM, as the process of matching and merging recordsenables the construction of the master data set.
+e) Entity resolution includes a set of activities that enable the identity of entity instances and the relationship between entity instances.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘b’ is the correct answer; It describes de-duplication and not entity resolution. Overall, de-duplication focuses on identifying and removing duplicate records within a dataset, while entity resolution aims to link and merge records representing the same real-world entity across different data sources. (paragraph 1.3.3.4.4)
+Question: Which of the following refers to the final phase (activity) in the reference data change request process?
+a) Receive change request.
+b) Identify impact.
+c) Identify stakeholder.
+d) Update and inform (if applicable).
+e) Decide and communicate.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘a’ is the correct answer; The final phase in the reference data change request process is ‘update and inform’. The other answers are all phases in the process. (paragraph 4.3)
+
+Question: Two references that do not represent the same entity and are linked with a single identifier are called false-negatives.
+a) True
+b) False
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Statement is false. What is described in the statement refers to false positives. (paragraph 1.3.3.4.4.1)
+
+Question: Which of the following statements is NOT a critical activity in the lifecycle management process for master data management?
+a) Balancing local data needs with enterprise data needs, including support and maintenance.
+b) Identifying multiple instances of the same entity represented within and across datasources.
+c) Reconciling and consolidating data across sources to provide a master record or the best version of the truth.
+d) Identifying improperly matched or merged instances and ensuring they are resolved and correctly associated with identifiers.
+e) Enforcing the use of Master Data values within the organization.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘a’ is the correct answer. This is an implementation principle of Data Integration and Interoperability (chapter 9, paragraph 1.2). The other activities are a (critical) part of the lifecycle management process for master data management. (paragraph 1.3.3.3)
+
+Question: Master Data Management (MDM) entails control over defined domain values and their definitions.
+a) True
+b) False
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Statement is false. The description is of Reference Data Management. MDM entails control over values and identifiers that enable consistent use, across systems, of the most accurate and timely data. (paragraph1.3.1)
+
+Question: Which of the following types of match rules is described by ‘identify and cross-reference records that appear to relate to a master record without the content of the cross-referenced record’?
+a) Duplicate identification match rules.
+b) Match link rules.
+c) Profile match rules.
+d) Match-merge rules.
+e) None of the above.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘b’ is the correct answer. Answer a, b and d are all matching workflow types. (paragraph 1.3.3.4.4.3). Profile match rules is an operational rule to define a profile, often with weights, in order to define different user profiles.
+Question: Which of the following characteristics of master data is specific in comparison with reference
+a) Non-volatile.
+b) Availab of accurate and current values.
+c) Low number of features per data area.
+d) Lower costs.
+e) No metadata required.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘b’ is the correct answer; Answers a, c, and d are characteristics of reference data, whilst metadata is always required. (paragraph 1.3.1) Within a trusted source, records that represent the most accurate data about entity instances are known as golden records.
+a) True
+b) False
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Statement is true. Even if there are some discussions about the equivalence with ‘single version of the Truth’. It is stated in paragraph 1.3.3.2
+
+Question: ????
+a) Show how data is used and shared.
+b) Show effectiveness of data ingestion.
+c) Show availability of data.
+d) Denote latency of data values.
+e) Determine the values of business rules.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘c’ is the correct answer. Show availability of data is not part of the data movement process, so it is not monitored in that context. It is a status. (paragraph 4.2)
+
+Question: Typically, OLAP tools have both a server component and an end-user client-facing component installed on the desktop, or available on the web.
+a) True
+b) False
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: The statement is true. The objective is to provide the functionality to any user in the business process. It must be aligned with power users and delivered along a self-service channel. (paragraph 3.3.3.1)
+
+Question: In which of the following do Inmon and Kimball differ in their thoughts about data warehouses?
+a) Data warehouses store data from other systems.
+b) Data warehouses make data accessible and usable for analysis.
+c) Data warehouses are subject-oriented.
+d) Data warehouses serve many purposes.
+e) The act of storage includes organizing the data in ways that increase its value.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘c’ is the correct answer; Subject-oriented is a specific characteristic in the thoughts of Inmon about data warehouses. Inmon and Kimball agree upon the other characteristics. (paragraph 1.3.5) 
+
+Question: The enterprise data warehouse bus matrix can be used to represent the long-term data content requirements, independent of technology.
+a) True
+b) False
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: The statement is true; It is stated in paragraph 1.3.6.
+
+Question: Which of the following is NOT an implementation guideline in the context of risk assessment in data warehouse implementations?
+a) Define data sensitivity and security constraints.
+b) Define isolated staging area and storage areas.
+c) Secure resources.
+d) Perform tool selection.
+e) Create an ingestion process to evaluate and receive source data.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘b’ is the correct answer; Defining isolated staging area and storage areas are based on requirements for implementations, while preparing for risk readiness. Operational requirements can be derived from these guidelines. (paragraph 5.1)
+
+Question: Which change data method is described by ‘source system changes are published as (near) real- time messages’ in the context of Change Data Capture?
+a) Time stamp delta load.
+b) Log table delta load.
+c) Database transaction log.
+d) Message delta.
+e) Full load.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘d’ is the correct answer. All the answers are change data methods and are described in paragraph 1.3.8.2. but the description refers to message delta. 
+Question: Trickle feeds execute batch loads on a frequent schedule (e.g. hourly, every 5 minutes etc.) or when a threshold is reached.
+a) True
+b) False
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Statement is true; It is stated in paragraph 1.3.5.3.
+
+Question: ???
+a) Start with the business goals and strategy.
+b) Identify and scope the business areas.
+c) Identify and interview the appropriate people.
+d) Define the operational requirements as input for Service Level Agreements.
+e) Capture the specific questions they are asking now and wanted to ask of the data.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘d’ is the correct answer. The other answers are part of the project and described in paragraph 2.1 Despite the fact that operational requirements play a role in data architecture choices and tools and infrastructure choices, requirements for a Service Level Agreement are different type of requirements. (paragraph 2.1)
+
+Question: Which of the following is an input in the data warehousing and business intelligence context diagram?
+a) Data products.
+b) Business requi'
+c) Lineage directory.
+d) Release plan.
+e) Bl activity monitoring.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘b’ is the correct answer; The others are deliverables in the data warehousing and business intelligence context diagram. (paragraph 1)
+
+Question: Which of the following Corporate Information Factory (CIF) components is described by ‘is an integrated database of operational data’?
+a) Data warehouse.
+b) Data mart.
+c) Operational data store (ODS).
+d) Staging area.
+e) All the above.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘c’ is the correct answer; All the components are described in paragraph 1.3.5. 
+
+Question: An ODS may serve as the primary source for a data warehouse; it may also be used to audit a data warehouse.
+a) True
+b) False
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Statement is false; HOLAP is simple a combination of MOLAP and ROLAP. It is described in paragraph 3.3.3.1.
+
+Question: ISO/IEC 11179 provides a framework for defining a metadata registry. It is designed to enable metadata-driven data exchange, based on exact definitions of data, beginning with data elements.
+a) True
+b) False
+Topic: Metadata Management
+Chapter: 12
+Explanation: Statement is true; It is stated in paragraph 1.3.3.
+
+Question: Which of the following statements is NOT correct?
+a) Adata dictionary defines the structure and contents of data sets.
+b) A data dictionary describes the content of databases along with sizing information, software versions and other metadata attributes.
+c) Data dictionaries are embedded in database tools for the creation, operation, and manipulation of data contained in them.
+d) Data dictionaries can describe in business terminology what data elements are available to the community.
+e) Adata dictionary can help ensure that information is not lost when physical structures are deployed in production.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘b’ is the correct answer; This describes a catalog. Catalogs and data dictionaries are both metadata repositories but with different purposes. They are described 1.3.5.5 (data dictionaries) and 1.3.5.7 (catalogs).
+Question: A centralized metadata architecture consists of a single metadata repository that contains copies of metadata from various sources.
+a) True
+b) False
+Topic: Metadata Management
+Chapter: 12
+Explanation: The statement is true. It is stated in paragraph 1.3.6.1. A distributed metadata architecture has no single (centralized) repository.
+
+Question: Which of the following file types is NOT used and produced during the scanning of metadata repositories and further integration and loading?
+a) Control files.
+b) User access files.
+c) Log files.
+d) Reuse files.
+
+Chapter: 12
+Explanation: Answer ‘b’ is the correct answer. User access files are not about the content of the repositories. The other answers are files with processing information during integration and/or load process. (paragraph 2.4.1)
+
+Question: Which of the following activities refers to ‘stitching’ in the context of data lineage?
+a) Connecting the pieces of data lineage.
+b) Uncovering information how data flows throu rganization.
+c) Understanding the content and structure of data.
+d) Providing zoom-in/zoom-out capabilities to show data element lineage.
+e) Designating a metadata repository as a central point for consolidating data.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘a’ is the correct answer. It is stated in paragraph 4.1 The other answers are activities in the context of data lineage and/or metadata, but not ‘stitching’.
+Question: The majority of business metadata is generated as the data is processed.
+a) True
+b) False
+Topic: Metadata Management
+Chapter: 12
+Explanation: Statement is false. Initial business metadata is often manually generated. ‘Generated when data is processed’ refers to operational metadata and very often to technical metadata. (paragraph 1.3.5)
+
+Question: Which of the following is an input in the metadata management context diagram?
+a) Metadata strategy.
+b) Data architecture.
+c) Data lineage.
+d) Metadata standards.
+e) Impact analysis.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘b’ is the correct answer; The others are all deliverables in the metadata management context diagram. (paragraph 1)
+
+Question: Which metadata type describes details of the processing and accessing of data?
+a) Technical metadata.
+b) Administrative metadata.
+c) Business metadata.
+d) Operational metadata.
+e) None of the above.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘d’ is the correct answer; The description of the metadata types is in paragraph 1.3.2.1.
+Question: Which of the following is a NOT a limitation of a centralized repository?
+a) Maintenance can be costly.
+b) High availability.
+c) Necessity of complex processes to update the metadata.
+d) Extraction can require custom modules of middleware.
+e) Validation and maintenance of customized code.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘b’ is the correct answer. High availability is an advantage not a limitation. The limitations and advantages are described in paragraph1.3.
+
+Question: Which of the following functionality-focused requirements is described by ‘how frequently metadata attributes and sets will be updated’
+a) Volatility
+b) Synchronization
+c) History
+d) Structure
+e) Maintenance
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘a’ is the correct answer; All the answers are functionality-focused requirements and are described in paragraph 2.2.
+
+Question: The deliverables from a risk assessment in the context of metadata include a strategy and a roadmap.
+a) True
+b) False
+Topic: Metadata Management
+Chapter: 12
+Explanation: Statement is true; In general, a strategy and roadmap will be deliverables of an assessment. For metadata is it not different. And the metadata strategy may be part of an overall data governance strategy. (paragraph 5.1)
+
+Question: Which of the following activities in the context of a business glossary is performed by a technical user?
+a) Use the business glossary to understand the terminology and the data.
+b) Use the business glossary to manage the lifecycle of terms.
+c) Enhance the enterprise knowledge by associating data assets with glossary terms.
+d) Raise terminology and issues and help in resolving difference across the organization.
+e) Use the business glossary to make architecture, systems design and impact analysis.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘e’ is the correct answer. Answer a is related to business users, and answers b, c, d are specific activities undertaken by data stewards. (paragraph 1.3.5.2)
+
+Question: Metadata for unstructured data includes the categories of descriptive metadata and administrative metadata but NOT structural metadata.
+a) True
+b) False
+Topic: Metadata Management
+Chapter: 12
+Explanation: Statement is false. Structural metadata should also be available for unstructured data. It is stated in paragraph 1.3.4.
+
+Question: Data quality rules and standards are a critical form of metadata. To be effective they need to be managed like metadata.
+a) True
+b) False
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Statement is true; it is stated in paragraph 2.7.
+
+Question: Which of the following is NOT part of a high-level category of data quality metrics when measuring and reporting on quality?
+a) Level of quality.
+b) Conformance with service levels.
+c) Metadata rules.
+d) Data quality trends.
+e) Return on investment.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘c’ is the correct answer; First it is a different metric because it is about metadata, but more importantly the rule defines how to arrive at values and metrics. (paragraph 6.2)
+
+Question: Which of the following is described by ‘rules that indicate the characteristics associated with expectations for accessibility and availability of data’ in the context of data quality business rules’?
+a) Timeliness validation.
+b) Accuracy verification.
+c) Mapping conformance.
+d) Range conformance.
+e) Definition conformance.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘a’ is the correct answer; All the business rules are described in paragraph 1.3.7.
+
+Question: Data cleansing transforms data to make it conform to data standards and domain rules.
+a) True
+b) False
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Statement is true; It is stated in 1.3.10.1.
+
+Question: Which of the following concepts has no relationship with the data quality dimension accuracy?
+a) Valid values control.
+b) Agree with real world.
+c) Precision of data values.
+d) Values conform to business rules.
+e) Values conform to other datatype specifications.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘b’ is the correct answer; This concept refers to ‘integrity’. The others to ‘accuracy’. (paragraph 1.3.3; figure 92) 
+
+Question: Failure to enforce referential integrity is an example of?
+a) Issues caused by lack of leadership.
+b) Issues caused by data entry processes.
+c) Issues caused by data processing functions.
+d) Issues caused by system design.
+e) Issues caused when fixing issues.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘d’ is the correct answer; There are several cause types of data quality issues. All are described in paragraph 1.3.8.x).
+
+Question: Thomas Redman defined three general categories of Data Quality: data model, data values, and representation. Which of the following is NOT a dimension in the category ‘data values’?
+a) Accuracy
+b) Completeness
+c) Currency
+d) Consistency
+e) Format precision
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘e’ is the correct answer; Format precision is a dimension in the category ‘representation’. All the categories are described in paragraph 1.3.3. 
+
+Question: ????
+meaningful value components.
+a) True
+b) False
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Statement is true. It is stated in paragraph 1.3.10.3.
+
+Question: Which of the following is NOT a part of high-level categories of data quality metrics?
+a) Levels of quality.
+b) Data quality rule thresholds.
+c) Data quality trends
+d) Data quality plan roll-out.
+e) Return on investment.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘b’ is the correct answer. Data quality rule thresholds often reflect percentages, so no high-level category (paragraph 2.7.2). The others are all high-level categories and are described in paragraph 6.2.
+
+Question: Which of the following data quality dimensions is related to the concept ‘retention?’
+a) Accessibility
+b) Precision
+c) Privacy
+d) Timeliness
+e) Completeness
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘d’ is the correct answer. In paragraph 1.3.3 (figure 92) the relationships between quality dimensions and concepts are represented. Timeliness is related to retention.
+
+Question: Data Veracity, one of the Vs of Big Data, is similar to Data Quality
+a) True
+b) False
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Statement is false. They both have to do with data and quality and are closely related, however the use of the quality parameter is often different. Data veracity is defined as ‘the trustworthy of the data’ (chapter 14; paragraph 1.3.3) and closely related to ‘value’ of the data and usefulness. Data quality and level of quality is defined via the defined dimensions (paragraph 1.3.3). Level of quality is not the same as trustworthy.
+
+Question: Which of the following is a correct view description of predictive analytics?
+a) Hindsight
+b) Insight
+c) Foresight
+d) Oversight
+e) None of the above
+Topic: Big Data and Data Science
+Chapter: 14
+Explanation: Answer ‘b’ is the correct answer; Descriptive analytics provides hindsight, prescriptive analytics provides foresight and finally data governance provides oversight. Unsupervised learning techniques can be used to provide oversight for text mining in the context of unstructured data analytics but that differs from predictive analytics. (paragraph 1.3.1)
+Question: Which of the following is NOT a technique for data and text mining?
+a) Profiling
+b) Association
+c) Clustering
+d) Data minimization
+e) Data reduction
+Topic: Big Data and Data Science
+Chapter: 14
+Explanation: Answer ‘a’ is the correct answer; It is important to note the difference between data reduction and data minimization. Purpose limitation is the driver for data minimization, while for data reduction decreasing the volume itself is the driver. Both can contribute to risk reduction. (paragraph 1.3.10) Predictive analytics is the sub-field of unsupervised learning where users attempt to model data
+
+Question: elements and predict future outcomes through evaluation of probability estimates.
+a) True
+b) False
+Topic: Big Data and Data Science
+Chapter: 14
+Explanation: Statement is false; Predictive analytics is sub-field of supervised learning.
+
+a) True
+b) False
+Topic: Big Data and Data Science
+Chapter: 14
+Explanation: Statement is true; Unsupervised learning techniques are used to codify large data sets, but supervised techniques can be used to provide orientation and oversight. Both can be used in the context of unstructured text analytics. (paragraph 1.3.13).
+Question: Which of the following is NOT correct in the context of MPP shared-nothing database technologies?
+a) MPP stands for Massively Parallel Processing.
+b) In MPP databases the data is portioned.
+c) This type of computing architecture is not scalable.
+d) There is no disk sharing or memory contention.
+e) This technology enables in-database analytical functions.
+Topic: Big Data and Data Science
+Chapter: 14
+Explanation: Answer ‘c’ is the correct answer; Scalability is one of the key features. (paragraph 3.1)
+
+Question: Which of the following statements refer to Data Management Maturity Assessment (DMMA)?
+a) It describes how to plan for and successfully move through the cultural changes that are necessary to embed effective data management practices in an organization.
+b) It provides best practices and considerations for organizing data management teams and enabling successful data management practices.
+c) It outlines an approach to evaluating and improving an organization’s data management capabilities.
+d) It includes the planning, implementation and control processes to manage decision support data.
+e) It describes the technologies and business processes that emerge as the ability to collect and analyze data large and diverse datasets.
+Topic: Data Management
+Chapter: 1
+Explanation: Answer ‘c’ is the correct answer; All the definitions can be found in paragraph 4.
+Question: Which of the following is a Data Management Maturity Assessment (DMMA) framework?
+a) CMMI-DMM developed by Capability Maturity Model Institute (CMMI).
+b) DCAM (Data Management Capability Assessment Model) developed by EDM Council.
+c) IBM's Data Governance Council Maturity Model.
+d) Gartner’s Enterprise Information Management Maturity Model.
+e)All ofthe above
+Topic: Data Management Maturity Assessment (DMMA)
+Chapter: 15
+Explanation: Answer ‘e’ is the correct answer; All these frameworks are considered as DMMA and are described in paragraph 1.3.3.
+Question: Which of the following is NOT a criteria for selecting a Data Management Maturity (DMM) framework?
+a) Accessibility
+b) Repeatable
+c) Extensible and flexible
+d) Prescriptive
+e) Technology neutral
+Topic: Data Management Maturity Assessment (DMMA)
+Chapter: 15
+Explanation: Answer ‘d’ is the correct answer; The framework must be non-descriptive while it describes what needs to be performed, not how it must be performed. (paragraph 4.1)
+
+Question: ????
+Maturity Assessment (DMMA).
+a) True
+b) False
+Topic: Data Management Maturity Assessment (DMMA)
+Chapter: 15
+Explanation: Statement is true. It is stated in paragraph 4.2.
+
+Question: Which of the following is an input in the data management maturity assessment context diagram?
+a) Ratings and ranks.
+b) Readiness assessment.
+c) Roadmap.
+d) Benchmarks.
+e) Executive briefings.
+Topic: Data Management Maturity Assessment (DMM
+Chapter: 15
+Explanation: Answer ‘d’ is the correct answer; The others are deliverables in the data management maturity assessment context diagram. (paragraph 1)
+
+Question: Which of the following statements is NOT correct?
+a) In a decentralized model, data management responsibilities are distributed across different lines of business and IT.
+b) In a networked model more formality is established by the RACI-model through documented series of connections and accountabilities.
+c) In a centralized model there are no organizational changes required.
+d) Both a network model and a decentralized model benefit from a flat structure.
+e) In a centralized model everything is owned by the Data Management organization.
+Topic: Data Management Organization and Role Expectations
+Chapter: 16
+Explanation: Answer ‘c’ is the correct answer; Generally, a centralized model requires a new organization. This often generates a lot of organizational changes. (paragraph 3.x)
+Question: Generally, a Chief Data Officer (CDO) is on the IT-side and the Chief Information Officer (CIO) is on the business-side.
+a) True
+b) False
+
+Question: Which of the following statements is correct?
+a) Data represents facts and is also a means of representation.
+b) Context is necessary for data to be meaningful.
+c) Metadata is a representation of the conventions in a system, necessary to interpret data.
+d) Changes in technology have expanded the scope of data management.
+e) Allthe above.
+
+Question: The Belmont principles include respect for persons, beneficence and justice.
+a) True
+b) False
+
+Question: The first activity to be performed in the implementation of Data Governance is?
+a) Develop Data Governance strategy.
+b) Perform readiness assessment.
+c) Perform discovery and business alignment.
+d) Define Data Governance for the organization.
+e) Develop organizational touchpoints.
+
+Question: Which of the following is an input in the data architecture context diagram?
+a) Implementation roadmap.
+b) Data flows.
+c) Enterprise data model.
+d) Data value chains.
+e) Enterprise Architecture.
+Question: The purpose of Data Governance is to ensure an organization gets value out of its data.
+a) True
+b) False
+Question: Which of the following is a deliverable in the data modeling and design context diagram?
+a) Data sets.
+b) Physical data model.
+c) Data standards.
+d) Enterprise taxonomy.
+e) Data architecture.
+
+Question: Which of the following statements is NOT correct concerning row-oriented data-structure/-storage?
+a) Row-oriented structure is more efficient when an aggregate needs to be computed over many rows.
+b) Row-oriented structure is more efficient when many columns of a single row are required at the same time.
+c) Row-oriented structure is more efficient when writing a new row if all of the row data is supplied at the same time.
+d) Row-oriented is usually a relational structure.
+e) Row-oriented storage layouts are well suited for Online Transaction Processing (OLTP).
+
+Question: Which of the following is an input in the data security context diagram?
+a) Data security architecture.
+b) Data security audit reports.
+c) Enterprise data models.
+d) Documented security classifications.
+e) Authentication and user access history.
+
+Question: In a synchronous dataflow the system providing data does not wait for the receiving system to acknowledge update before continuing processing.
+a) True
+b) False
+
+Question: A dataset comprised of county-level statistics provided by the national government would be an example of?
+a) Reference data
+b) Master data
+c) Historical data
+d) Metadata
+e) Transactional data
+Question: Which of the following is an input in the document and the content management context diagram?
+a) Content repository.
+b) Policy and procedures.
+c) Audit trail and log.
+d) Legal retention requirements.
+e) Content and records management strategy.
+
+
+Question: ????
+a) Drill down/up
+b) Roll-up
+c) Slice
+d) Dice
+e) All of the above
+
+Question: Metadata management is not only a knowledge management challenge, it is also a risk management necessity.
+a) True
+b) False
+
+Question: Which ISO standard defines the characteristics for any organization in the enterprise supply chain to objectively determine conformance of the data?
+a) 1SO 9000
+b) ISO 3166
+c) 18015489
+d) so 8000
+e) SO 22745
+Question: Which of the following is an input in the big data and data science context diagram?
+a) Big data strategy & standards.
+b) IT standards.
+c) Acquired data sources.
+d) Data insights and findings.
+e) Data sourcing plan.
+
+Question: Which of the following assessment level characteristics is NOT correct for the Capability Maturity Model?
+a) Level 1 - absence of capability
+b) Level 2 - repeatable
+c) Level 3 - defined
+d) Level 4 - managed
+e) Level 5 - optimized
+
+Question: Which of the following statements is NOT correct?
+a) Inadecentralized model, data management responsibilities are distributed across different lines of business and IT.
+b) In anetworked model more formality is established by the RACI-model thro documented series of connections and accountabilities.
+c) Inacentralized model there are no organizational changes required.
+d) Both anetwork model and a decentralized model benefit from a flat structure.
+e) Inacentralized model everything is owned by the Data Management organization.
+
+Question: Communication interrogatives are the columns and reification transformations are the rows in the Zachman Framework.
+a) True
+b) False
+
+Question: Which description refers to a conceptual data model?
+a) It is a detailed representation of data requirements, usually in support of specific usage and context.
+b) It captures the high-level requirements as a collection of related concepts.
+c) It represents a detailed technical solution.
+d) It is used specifically to represent data in motion between systems.
+e) It represents data as relations or tables.
+
+Question: Which of the following is NOT a guiding principle for DBAs?
+a) Identify and act on automation opportunities.
+b) Build with reuse in mind.
+c) Understand and appropriately apply best practices.
+d) Reduce risk by reducing exposure.
+e) Connect data standards to support requirements.
+
+Question: Which of the following sources is NOT part of the data security requirements model?
+a) Security classifications.
+b) Government regulations.
+c) Legitimate concerns.
+d) Stakeholder concerns.
+e) Necessary business access needs.
+
+Question: In the context of ETL which of the following statements is correct?
+a) ETL is only performed as a periodical scheduled event (batch).
+b) The extract process includes selecting the required data.
+c) The transform process makes the data compatible with the structure of the source data store.
+d) The load step of ETL is storing the result of the transformation in the source system.
+e) If the source system has more transformation capability, then the process may be switched to ELT.
+
+
+Question: ????
+Recordkeeping Principles)?
+a) Principle of accountability.
+b) Principle of availability.
+c) Principle of retention.
+d) Principle of due diligence.
+e) Principle of transparency.
+
+Question: Which of the following is NOT a guiding principle for Reference and Master Data?
+a) Shared data
+b) Quality
+c) Stewardship
+d) Business growth
+e) Authority
+
+Question: An Enterprise Data Warehouse (EDW) is a distributed data warehouse designed to service the Bl needs of the entire organization.
+a) True
+b) False
+
+Question: Which of the following is a deliverable in the metadata management context diagram?
+a) Metadata strategy.
+b) Metadata issues.
+c) Data governance metadata.
+d) Data architecture.
+e) Business metadata.
+Question: Which of the following is NOT a level of granularity for data quality measurements?
+a) Instance.
+b) Dataset.
+c) Data record.
+d) Data element.
+e) Data quality rule.
+
+Question: Which of the following is a deliverable in the data governance and stewardship context diagram?
+a) Data maturity assessment.
+b) IT strategies and goals.
+c) Organization policies and standards.
+d) Regulatory requirements.
+e) Business glossary.
+Question: When an enterprise data model is built up top-down, the subject area structure is based on existing data models.
+a) True
+b) False
+Question: Which description refers to a physical data model?
+a) It is a detailed representation of data requirements, usually in support of specific usage and context.
+b) It captures the high-level requirements as a collection of related concepts.
+c) It documents how data is to be stored and accessed in a database.
+d) It is used specifically to represent data in motion between systems.
+e) It represents data as relations or tables.
+Question: DBAs maintain and assure the accuracy and consistency of data over its entire lifecycle.
+a) True
+b) False
+Question: Risk reduction and business growth are primarily the drivers of data security activities.
+a) True
+b) False
+Question: Which of the following statements about change data capture is NOT correct?
+a) It is a method of reducing bandwidth by filtering to include only data that has been changed.
+b) It monitors a dataset for changes and then passes those changes to other datasets.
+c) It may be log-based or data-based.
+d) In log-based change data captures, data activity logs created by the database management system are copied and processed.
+e) None of the above.
+Question: Which of the following is used to exchange information within the Semantic Web?
+a) Ontology
+b) Thesaurus
+c) Data model
+d) Syntax
+e) Taxonomy
+
+
+Question: Which of the following characteristics of reference data is specific in comparison with master data?
+a) More volatile.
+b) More complex structures.
+c) Usually created outside an organization.
+d) Higher costs.
+e) No metadata required.
+Question: Which of the following statements about the staging area in a Corporate Information Factory (CIF) is NOT correct?
+a) Astaging area stands between the operational source and the target databases.
+b) Astaging area is a CIF component.
+c) The ETL process takes place in the staging area.
+d) It is used by end users.
+e) Most data in the data staging area is transient.
+Question: Which of the following is NOT a guiding principle for successful metadata implementation?
+a) Organizational commitment
+b) Authentication
+c) Access
+d) Audit
+e) Socialization
+Question: Which of the following is NOT a core dimension of data quality?
+a) Privacy
+b) Validity
+c) Latency
+d) Timeliness
+e) Accuracy
+Question: Which driver for Data Governance focuses on reducing risks (instead of improving processes)?
+a) Data security.
+b) Data quality management.
+c) Metadata management.
+d) Vendor management.
+e) Regulatory compliance.
+
+Question: Which of the following is NOT a defined work stream of an Enterprise Data Architecture practice?
+a) Strategy.
+b) Acceptance and culture.
+c) Data quality.
+d) Results (artifacts).
+e) Organization.
+Question: Which of the following statements is NOT true?
+a) Adata model describes an organization’s data as the organization understands it or wants it to be.
+b) Adata model contains a set of symbols with text labels that visually represent data requirements as communicated to the data modeler.
+c) Data models are the main medium used to communicate data requirements from business to IT.
+d) Within IT the data model is the main medium from modelers and architects to database designers and developers.
+e) None of the above.
+Question: Which of the following is NOT part of the ac
+a) Availability
+b) Consistency
+c) Isolation
+d) Atomicity
+e) Duration
+Question: Which of the following mentions the correct As of data security requirements categories (the so called Four As)?
+a) Access, Availability.
+b) Audit, Availability.
+c) Authentication, Access.
+d) Authorization, Accuracy.
+e) Audit, Accuracy.
+Question: Latency is the time difference between when data is generated in the source system and when the data is available for use in the target system.
+a) True
+b) False
+
+Question: A thesaurus is a type of controlled vocabulary used for what purpose?
+a) Content management
+b) Content generation
+c) Content retrieval
+d) Content integration
+e) Content publishing
+Question: Which of the following is NOT a product master data solution to support a business function?
+a) Product information management (PIM).
+b) Product data management (PDM).
+c) Product lifecycle management (PLM).
+d) Product data in a customer relationship management (CRM) system.
+e) Product data in a manufacturing execution system (MES).
+Question: Which of the following statements is NOT correct in the context of approaches for shorter latency requirements?
+a) Batch processing has low latency requirements.
+b) Trickle feeds refer to source accumulation.
+c) Streaming refers to bus accumulation.
+d) Messaging refers to target accumulation.
+e) All of the above.
+Question: Which metadata type describes the content and condition of the data and includes details related to data governance?
+a) Technical metadata.
+b) Administrative metadata.
+c) Business metadata.
+d) Operational metadata.
+e) None of the above.
+Question: Data quality rules and standards are a critical form of metadata. To be effective they need to be managed like metadata.
+a) True
+b) False
+Question: What do business value measurements on Enterprise Data Architecture NOT track?
+a) Business agility improvements.
+b) Business process changes.
+c) Business quality.
+d) Business operation quality.
+e) Business environment improvements.
+Question: Cardinality captures how many of one entity (entity instances) participate in the relationship with how many of the other entity.
+a) True
+b) False
+Question: Which of the following statements is valid concerning sandboxes?
+a) Asandbox is an alternate environment that allows read-only connections to production data.
+b) Sandboxes are valuable when performing Proof-of-Concept.
+c) Asandbox can be either a subset of the production system or a completely separate environment.
+d) Sandbox users often have CRUD rights.
+e) All of the above.
+Question: Which of the following is NOT an encryption method?
+a) Symmetric
+b) Hash
+c) Public-key
+d) Candidate-key
+e) Private-key
+Question: Which of the following is a deliverable in the data integratio d interoperability context diagram?
+a) Data access agreements.
+b) Data needs and standards.
+c) Data semantics.
+d) Source data.
+e) Business goals and strategies.
+Question: Taxonomies can have different structures. Which of the following is NOT a taxonomy structure?
+a) Flat taxonomy.
+b) Hierarchical taxonomy.
+c) Facet taxonomy.
+d) Network taxonomy.
+e) Relational taxonomy.
+Question: Taxonomic reference data structures capture information at different levels of specificity.
+a) True
+b) False
+Question: Which of the following is a deliverable in the data warehousing and business intelligence context diagram?
+a) Data products.
+b) IT strategy.
+c) Business requirements.
+d) Industry and external data.
+e) Internal data feeds.
+Question: Like other forms of data, metadata also has a lifecycle and must be managed.
+a) True
+b) False
+Question: Which stage is NOT part of the Shewhart/Deming cycle?
+a) Act
+b) Plan
+c) Check
+d) Do
+e) Execute
+Question: Which of the following is NOT a GDPR principle?
+a) Purpose limitation
+b) Risk minimization
+c) Accuracy
+d) Storage limitation
+e) Data minimization
+Question: Which of the following describes a Data Governance Office?
+a) The primary and highest authority organization for data governance in an organization.
+b) Manages the data governance initiatives.
+c) Ongoing focus on enterprise-level data definitions and data management standards across all knowledge areas.
+d) Communities of interest focused on one or more specific subject areas or projects.
+e) A departmental data governance council in large organizations.
+Question: ????
+a) Where
+b) Who
+c) What
+d) When
+e) How
+Question: Which of the following statements is NOT true?
+a) A foreign key is used in physical and sometimes conceptual data model schemes.
+b) Asimple key is one attribute that uniquely identifies an entity instance.
+c) Acompound key is a set of two or more attributes that together uniquely identify an entity instance.
+d) Acomposite key contains one compound key and at least one other simple key or compound key.
+e) Asuper key is any set of attributes that uniquely identify an entity instance.
+Question: The CAP theorem states that, at the most, three properties can exist in any shared-data system.
+a) True
+b) False
+Question: Which of the following is NOT an example of malware?
+a) Cookies
+b) Spyware
+c) Adware
+d) Worm
+e) Trojan horse
+Question: Which of the following is an interaction model that describes the way connections are made between systems?
+a) Hub and spoke.
+b) Publish-subscribe.
+c)  Point-to-point.
+d) Enterprise Service Bus.
+e) All ofthe above.
+Question: E-discovery is the process of finding electronic records that might serve as evidence in a legal action.
+a) True
+b) False
+
+Question: Which of the following is an input in the reference and master data context diagram?
+a) Master and reference data requirements.
+b) Reusable data services.
+c) Data models and integration patterns.
+d) Cross Functional Requirements.
+e) Reliable reference and master data.
+Question: Data warehouse/business Intelligence projects have three concurrent development tracks: data, technology and business intelligence tools.
+a) True
+b) False
+Question: Which of the following statements is NOT correct in the context of metadata itself, not in a specific application?
+a) Metadata is essential to data management.
+b) Metadata provides the primary means of capturing and managing organizational knowledge about data.
+c) Metadata improves the alignment between the technology assets and the business organization.
+d) Without reliable metadata an organization does not know what data it has.
+e) Without metadata, an organization may not be able to manage its data at all.
+Question: What are incorrect assumptions about data sources an example of?
+a) Issues caused by lack of leadership.
+b) Issues caused by data entry processes.
+c) Issues caused by data processing functions.
+d) Issues caused by system design.
+e) Issues caused when fixing issues.
+Question: Which of the following is NOT a so-called V-characteristic of Big Data?
+a) Volume
+b) Variety
+c) Veracity
+d) Vulnerability
+e) Velocity
+Question: Which of the following is NOT a type of data steward?
+a) Business data steward.
+b) Data owner.
+c) Technical data steward
+d) Operational data specialist.
+e) Enterprise data steward.
+
+Question: Data model is called a Star Schema.
+a) True
+b) False
+
+Question: What is the final step in the master data management process?
+a) Data model management.
+b) Data validation, standardization and enrichment.
+c) Data acquisition.
+d) Data sharing and stewardship.
+e) Entity resolution.
+Question: The acronym ETL stands for
+a) Extract, Translate, Load
+b) Extract, Transform, Load
+c) Export, Transfer, Load
+d) Export, Transform, Load
+e) Extract, Transfer, Load
+Question: Which of the following does NOT describe operational metadata details of the processing and accessing of data?
+a) Access permissions.
+b) Error logs.
+c) Volumetric and usage patterns.
+d) Data sharing rules and agreements.
+e) Service level agreements.
+Question: Which of the following is a deliverable in the data quality management context diagram?
+a) DQM procedures.
+b) Data lineage.
+c) Business rules.
+d) Technical metadata.
+e) Data quality expectations.
+Question: Which principle for data asset accounting is described as ‘If a risk is known, it must be reported’?
+a) Audit principle
+b) Due diligence principle
+c) Risk principle
+d) Going concern principle
+e) Value principle
+Question: Which of the following is NOT a NoSQL database type?
+a) Document
+b) Anchor
+c)  Key-value
+d) Column-oriented
+e) Graph
+Question: A system of record is an authoritative system where data consumers can obtain reliable data to support transactions and analysis.
+a) True
+b) False
+Question: Which of the following is NOT a storage area in a data warehouse architecture?
+a) Operational data store.
+b) Data mart.
+c) Cube.
+d) Data lake.
+e) Central warehouse.
+Question: The acronym CMDB stands for
+a) Configuration Master Data Base
+b) Configuration Management Data Base
+c) Change Management Data Base
+d) Configuration Monitoring Data Base
+e) Capture Management Data Base
+Question: Data integration tools provide metadata about the execution of the various data integration jobs, including last successful run, duration, and job status.
+a) True
+b) False
+Question: Which of the following statements is NOT an objective of a business glossary?
+a) Enable a common understanding of the core business concepts and terminology.
+b) To bea bridge between business strategy and technology execution.
+c) Reduce the risk that data will be misused due to inconsistent understanding of the business concepts.
+d) Improve the alignment between technology assets and the business organization.
+e) Maximize the search capability and enable access to documented institutional Knowledge.
+Question: In data modeling what is the purpose of a foreign key?
+a) It assures that a value in a specific column in a table is unique.
+b) It establishes relationships between tables/entities.
+c) It is an additional key that can be used in addition to the primary key to locate specific data.
+d) It serves a technical function in a table, not visible to end users.
+e) It identifies the entity instance to which it belongs.
+Question: Which of the following is NOT a common business driver of master data management?
+a) Meeting organizational data requirements.
+b) Managing data quality.
+c) Managing the costs of data integration.
+d) Reducing risk.
+e) Making data available in the format and timeframe needed.
+Question: In modern data warehouse solutions, it is not only structured data that can be processed but also semi-structured and unstructured data.
+a) True
+b) False
+Question: Which of the following statements about metadata types is NOT correct
+a) Descriptive metadata describes a resource and enables identification and retrieval.
+b) Structural metadata describes relationships within and among resources and their components parts.
+c) Administrative metadata is used to manage resources over their lifecycle.
+d) Business metadata focuses largely on the content and condition of the data and includes the technical names and definitions.
+e) Operational metadata describes details of the processing and accessing of data.
+Question: Which of the following is NOT a level of granularity for data quality measurements?
+a) Instance.
+b) Dataset.
+c) Data record.
+d) Data element.
+e) Data quality rule.
+Question: Who is responsible for the quality use of their organization’s data assets?
+a) Data Architect
+b) Data Modeler
+c) Chief Information Officer
+d) Database Administrator
+e) Data Steward
+Question: ????
+a) Public: externally visible.
+b) Internally visible: visible to children objects.
+c) Private: hidden.
+d) Confidential.
+e) All of the above.
+Question: Which of the following is NOT a guiding principle for a data warehouse implementation?
+a) One-size fits all.
+b) Start with the end in mind.
+c) Focus on business goals.
+d) Build metadata with the data warehouse.
+e) Collaborate.
+Question: A bi-directional metadata architecture is an example of a hybrid metadata architecture.
+a) True
+b) False
+Question: In developing data quality metrics, which characteristic should be taken into account?
+a) Accountability
+b) Acceptability
+c) Measurability
+d) Controllability
+e) All of the above
+Question: Which of the following is NOT an example of touch points that support alignment and cohesiveness of an enterprise data governance in areas outside the direct authority of the Chief Data Officer?
+a) Procurement and contracts.
+b) Regulatory compliance.
+c) Budget and funding.
+d) System development lifecycle framework.
+e) Business alignment assessment.
+Question: Which of the following best describes ‘data normalization’?
+a) Encrypting sensitive data.
+b) Organizing data to reduce redundancy and improve data integrity.
+c) Converting data into a standardized format.
+d) Backing-up data for recovery purposes.
+e) Removal of details in such a way to broaden applicability to a wide class of situations.
+Question: ISO/IEC 11179 describes the minimal components of a basic quality management system.
+a) True
+b) False
+Question: SPC is used for control, detection, and improvements. What is SPC an acronym for?
+a) Special Process Causes.
+b) Statistical Process Control.
+c) Special Process Control.
+d) Statistical Process Causes.
+e) Statistical Process Chart.
+Question: Which of the following activities is a basic step in planning for master data management?
+a) Identify candidate sources that will provide a comprehensive view of the master data entities.
+b) Develop rules for accurate matching and merging of entity instances.
+c) Establish an approach to identify and restore inappropriate matched and merged data.
+d) Establish an approach to distribute trusted data to systems across the enterprise.
+e) All of the above.
+Question: Which of the following statements is correct?
+a) Data represents facts and also a means of representation.
+b) Context is necessary for data to be meaningful.
+c) Metadata is a representation of the conventions in a system necessary to interpret data.
+d) Changes in technology have expanded the scope of data management.
+e) Allthe above
+Topic: Data Management
+Chapter: 1
+Explanation: Answer ‘e’ is the correct answer; As stated in paragraph 2.1 all statements are correct.
+
+Question: The Belmont principles include respect for persons, beneficence and justice.
+a) True
+b) False
+Topic: Data Handling Ethics
+Chapter: 2
+Explanation: Statement is true. The Belmont principles for medical research focus on human dignity and autonomy. And also, the European Data Protection Supervisor (EDPS) used this as basis for their four defined pillars that ensure ethical treatment of data. (paragraph 3.1)
+
+Question: The first activity to be performed in the implementation of Data Governance is?
+a) Develop Data Governance strategy.
+b) Perform readiness assessment.
+c) Perform discovery and business alignment.
+d) Define Data Governance for the organization.
+e) Develop organizational touchpoints.
+
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘a’ is the correct answer; An organization must first define Data Governance that supports the organization’s business strategy and goals. All the others are follow-on activities in the implementation of Data Governance. (paragraph 2)
+
+Question: Which of the following is an input in the data architecture context diagram?
+a) Implementation roadmap.
+b) Data flows.
+c) Enterprise data model.
+d) Data value chains.
+e) Enterprise Architecture.
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘e’ is the correct answer; The others are deliverables in the data architecture context diagram. (paragraph 1.2)
+
+Question: The purpose of Data Governance is to ensure an organization gets value out of its data.
+a) True
+b) False
+Topic: Data Governance
+Chapter: 3
+Explanation: Statement is false; Data Governance is about managing data assets properly according to policies and best practices. (paragraph 1)
+
+Question: Which of the following is a deliverable in the data modeling and design context diagram?
+a) Data sets.
+b) Physical data model.
+c) Data standards.
+d) Enterprise taxonomy.
+e) Data architecture.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘b’ is the correct answer; The other answers are inputs in the data modeling and design context diagram. (paragraph 1) Note: answer is correct for 2" Edition (not the revised edition)
+
+Question: Which of the following statements is NOT correct concerning row-oriented data-structure/-storage?
+a) Row-oriented structure is more efficient when an aggregate needs to be computed over many rows.
+b) Row-oriented structure is more efficient when many columns of a single row are required at the same time.
+c) Row-oriented structure is more efficient when writing a new row if all of the row data is supplied at the same time.
+d) Row-oriented is usually a relational structure.
+e) Row-oriented storage layouts are well suited for Online Transaction Processing (OLTP).
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘a’ is the correct answer; It is a description of a column-oriented structure.(paragraph 1.3.8.3.1)
+
+Question: Which of the following is an input in the data security context diagram?
+a) Data security architecture.
+b) Data security audit reports.
+c) Enterprise data models.
+d) Documented security classifications.
+e) Authentication and user access history.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘c’ is the correct answer. The others are deliverables in the data security context diagram. (paragraph 1)
+
+Question: In a synchronous dataflow the system providing data does not wait for the receiving system to acknowledge update before continuing processing.
+a) True
+b) False
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Statement is false. In a synchronous solution, an executing process waits, so statement is false. (paragraph 1.3.2.5)
+
+Question: A dataset comprised of county-level statistics provided by the national government would be an example of?
+a) Reference data.
+b) Master data.
+c) Historical data.
+d) Metadata.
+e) Transactional data.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘a’ is the correct answer; Reference data typically comes from outside the organization (i.e. the government). It is used to provide additional context on the organization’s data. (paragraph 1.3.2)
+
+Question: Which of the following is an input in the document and the content management context diagram?
+a) Content repository.
+b) Policy and procedures.
+c) Audit trail and log.
+d) Legal retention requirements.
+e) Content and records management strategy.
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘d’ is the correct answer; the other answers are deliverables in the document and content management context diagram. (paragraph 1)
+
+
+Question: Which of the following functions are part of common OLAP operations?
+a) Drill down/up
+b) Roll-up
+c) Slice
+d) Dice
+e) All of the above
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘e’ is the correct answer; Common OLAP operations may include all the mentioned functions. (paragraph 3.3.3.1) 
+Question: Metadata management is not only a knowledge management challenge, it is also a risk management necessity.
+a) True
+b) False
+Topic: Metadata Management
+Chapter: 12
+Explanation: Statement is true. Metadata is necessary to ensure an organization can identify private and sensitive data and can manage the data lifecycle for its own benefit and in order to meet compliance requirements and minimize risk exposure. (paragraph 1)
+
+Question: Which ISO standard defines the characteristics for any organization in the enterprise supply chain to objectively determine conformance of the data?
+a) ISO 9000
+b) ISO 3166
+c) ISO 15489
+d) ISO 8000
+e) ISO 22745
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘a’ is the correct answer; Paragraph 1.3.5 describes some ISO standards. And ISO 15489 is about governmental codes, ISO 9000 is about documentation standards (chapter 9, paragraph 1.3.3.), ISO 3166 is about country codes.
+
+Question: ????
+a) Big data strategy & standards.
+b) ‘IT standards.
+c) Acquired data sources.
+d) Data insights and findings.
+e) Data sourcing plan.
+Topic: Big Data and Data Science
+Chapter: 14
+Explanation: Answer’ ‘b is the correct answer; The others are deliverables in the big data and data science context diagram. (paragraph 1)
+
+Question: Which of the following assessment level characteristics is NOT correct for the Capability Maturity Model?
+a) Level 1 - absence of capability
+b) Level 2 - repeatable
+c) Level 3 — defined
+d) Level 4— managed
+e) Level 5 - optimized
+Topic: Data Management Maturity Assessment (DMMA)
+Chapter: 15
+Explanation: Answer ‘a’ is the correct answer; For level 1 the key characteristic is ‘initial or ad-hoc’. The ‘absence of capability’ refers to level 0. This level is often neglected. (paragraph 1)
+
+Question: Which of the following statements is NOT correct?
+a) Ina decentralized model, data management responsibilities are distributed across different lines of business and IT.
+b) In anetworked model more formality is established by the RACI-model thro documented series of connections and accountabilities.
+c) Inacentralized model there are no organizational changes required.
+d) Both anetwork model and a decentralized model benefit from a flat structure.
+e) Inacentralized model everything is owned by the Data Management organization.
+Topic: Data Management Organization and Role Expectations
+Chapter: 16
+Explanation: Answer ‘c’ is the correct answer; Generally, a centralized model requires a new organization. This frequently generates a lot of organizational changes. (paragraph 3.x)
+
+Question: Communication interrogatives are the columns and reification transformations are the rows in the Zachman Framework.
+a) True
+b) False
+Topic: Data Architecture
+Chapter: 4
+Explanation: Statement is true; In this 6x6 matrix enterprise architectural framework, the classifications are represented by the intersection of interrogatives (columns) and transformations (rows). Each cell is a unique type design artifact. (paragraph 1.3.2.1)
+
+Question: Which description refers to a conceptual data model?
+a) It is a detailed representation of data requirements, usually in support of a specific usage and context.
+b) It captures the high-level requirements as a collection of related concepts.
+c) Itrepresents a detailed technical solution.
+d) It is used specifically to represent data in motion between systems.
+e) It represents data as relations or tables.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘b’ is the correct answer. Answer a refers to a logical data model and answer c to a physical data model. Answer d is called a canonical model, a variant of a physical schema. Answer e refers to a relational model. (paragraph1.3.5)
+
+Question: Which of the following is NOT a guiding principle for DBAs?
+a) Identify and act on automation opportunities.
+b) Build with reuse in mind.
+c) Understand and appropriately apply best practices.
+d) Reduce risk by reducing exposure.
+e) Connect data standards to support requirements.
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘d’ is the correct answer; This is about risk management; the other answers are related to database management. (paragraph 1.2)
+
+Question: ????
+a) Security classifications.
+b) Government regulations.
+c) Legitimate concerns.
+d) Stakeholder concerns.
+e) Necessary business access needs.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘a’ is the correct answer; It is a classification of the data and not a requirement. The other answers are indeed part of the model. (paragraph 1)
+
+Question: In the context of ETL which of the following statements is correct?
+a) _ETLis only performed as a periodical scheduled event (batch).
+b) The extract process includes selecting the required data.
+c) The transform process makes the data compatible with the structure of the source data store.
+d) The load step of ETL is storing the result of the transformation in the source system.
+e) If the source system has more transformation capability, then the process may be switched to ELT.
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘b’ is the correct answer. ETL can be performed in batch but also in operations (a). Transform (c) and Load (d) are in the target system, not in the source system. ELT becomes an option if extra capability in the target system is available, not in the source. (paragraph 1.3.1)
+
+Question: Which of the following principles is NOT a GARP principle (GARP = Generally Acceptable Recordkeeping Principles)?
+a) Principle of accountability.
+b) Principle of availability.
+c) Principle of retention
+d) Principle of due diligence.
+e) Principle of transparency.
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘a’ is the correct answer. Due diligence principle is for Data Asset Accounting (chapter 3, paragraph 1.3.7). The others are GARP principles. (paragraph 1.2)
+
+Question: Which of the following is NOT a guiding principle for Reference and Master Data?
+a) Shared data
+b) Quality
+c) Stewardship
+d) Business growth
+e) Authority
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘d’ is the correct answer; Data Management and Data Governance in general play an important role for business growth. And business growth is also a primary driver of data security activities (besides risk reduction). But not a guiding principle for reference and master data. (paragraph 1.2)
+
+Question: An Enterprise Data Warehouse (EDW) is a distributed data warehouse designed to service the Bl needs of the entire organization.
+a) True
+b) False
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Statement is false; An EDW is a centralized data warehouse, so statement is false. (paragraph 1.3.2)
+Question: Which of the following is a deliverable in the metadata management context diagram?
+a) Metadata strategy.
+b) Metadata issues.
+c) Data governance metadata.
+d) Data architecture.
+e) Business metadata.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘a’ is the correct answer; Metadata strategy is a deliverable, the others are all inputs in the metadata management context diagram. (paragraph 1)
+
+Question: Which of the following is NOT a level of granularity for data quality measurements?
+a) Instance.
+b) Dataset.
+c) Data record.
+d) Data element.
+e) Data quality rule.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘e’ is the correct answer; A data quality rule defines how and what to measure and to validate. Granularity is about the level and the content of the data itself. (paragraph 2.7.2)
+Question: Which of the following is a deliverable in the data governance and stewardship context diagram?
+a) Data maturity assessment.
+b) ‘IT strategies and goals.
+c) Organization policies and standards.
+d) Regulatory requirements.
+e) Business glossary.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘e’ is the correct answer; The others are inputs in the data governance and stewardship context diagram. (paragraph 1)
+Question: When an enterprise data model is built up top-down, the subject area structure is based on existing data models.
+a) True
+b) False
+Topic: Data Architecture
+Chapter: 4
+Explanation: Statement is false; When an enterprise data model is built bottom up then it is based on existing data models. When using a top-down approach subject areas are firstly formed and then populated with models. (paragraph 1.3.3.1)
+
+Question: Which description refers to a physical data model?
+a) It is a detailed representation of data requirements, usually in support of a specific usage and context.
+b) It captures the high-level requirements as a collection of related concepts.
+c) It documents how data is to be stored and accessed in a database.
+d) It is used specifically to represent data in motion between systems.
+e) It represents data as relations or tables.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘c’ is the correct answer. Answer a refers to a logical data model and answer b to a conceptual data model. Answer d is called a canonical model, a variant of a physical schema. Answer e refers to a relational model. (paragraph 1.3.5)
+
+Question: DBAs maintain and assure the accuracy and consistency of data over its entire lifecycle.
+a) True
+b) False
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Statement is true; It is stated in paragraph 1.3.2.
+Question: Risk reduction and business growth are primarily the drivers of data security activities.
+a) True
+b) False
+Topic: Data Security
+Chapter: 7
+Explanation: Statement is true; It is stated in paragraph 1.1.
+Question: Which of the following statements about change data capture is NOT correct?
+a) It is a method of reducing bandwidth by filtering to include only data that has been changed.
+b) It monitors a dataset for changes and then passes those changes to other datasets.
+c) It may be log-based or data-based.
+d) In log-based change data captures, data activity logs created by the database management system are copied and processed.
+e) None of the above.
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘e’ is the correct answer. Answers a, b, c, d are all correct, so answer e is the correct answer here. (paragraph 1.3.3.2)
+
+Question: ????
+a) Ontology
+b) Thesaurus
+c) Data model
+d) Syntax
+e) Taxonomy
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘a’ is the correct answer. Ontologies provide the primary knowledge representation in the Semantic Web, and they are used in the exchange of information between Semantic Web applications. (paragraph 1.3.2.9)
+Question: Which of the following characteristics of reference data is specific in comparison with master data?
+a) More volatile.
+b) More complex structures.
+c) Usually created outside an organization.
+d) Higher costs.
+e) No metadata required.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer c is the correct answer; Reference data is very often created outside an organization (third-party). Answers a, b, and d are characteristics of master data and metadata is always required. (paragraph 1.3.1)
+Question: Which of the following statements about the staging area in a Corporate Information Factory (CIF) is NOT correct?
+a) Astaging area stands between the operational source and the target databases.
+b) Astaging area is a CIF component.
+c) The ETL process takes place in the staging area.
+d) It is used by end users.
+e) Most data in the data staging area is transient.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘d’ is the correct answer; While the ETL data processing takes place in the staging area, it will not be used by end users. (paragraph 1.3.5)
+
+Question: Which of the following is NOT a guiding principle for successful metadata implementation?
+a) Organizational commitment
+b) Authentication
+c) Access
+d) Audit
+e) Socialization
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘b’ is the correct answer. Authentication is important in a data security context. It validates users’ access. To verify if the person is who he claims to be. It is also one of the four As (data security requirements categories). (paragraph 1.2)
+Question: Which of the following is NOT a core dimension of data quality?
+a) Privacy
+b) Validity
+c) Latency
+d) Timeliness
+e) Accuracy
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘c’ is the correct answer; Latency is not a core dimension of data quality. Latency is the time difference between when data is generated in the source system and when the data is available for use in the target system (knowledge area ‘data integration and interoperability’, chapter 8, paragraph 1.3.2).
+Question: Which driver for Data Governance focuses on reducing risks (instead of improving processes)?
+a) Data security.
+b) Data quality management.
+c) Metadata management.
+d) Vendor management.
+e) Regulatory compliance.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘a’ is the correct answer; Drivers for Data Governance focus on reducing risk or improving processes. The others focus on improving processes. Answer a focuses on reducing risks. (paragraph 1.1)
+
+Question: ????
+practice?
+a) Strategy.
+b) Acceptance and culture.
+c) Data quality.
+d) Results (artifacts).
+e) Organization.
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘c’ is the correct answer; Data Quality is not a defined work stream for Enterprise Data Architecture. It is a defined Knowledge Area in the DAMA- DMBOK framework. And, of course, it is related to any other data defining and data processing topic. (paragraph 2.1)
+
+Question: Which of the following statements is NOT true?
+a) Adata model describes an organization’s data as the organization understands it or wants it to be.
+b) Adata model contains a set of symbols with text labels that visually represent data requirements as communicated to the data modeler.
+c) Data models are the main medium used to communicate data requirements from business to IT.
+d) Within IT the data model is the main medium from modelers and architects to database designers and developers.
+e) None of the above.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer “e’ is the correct answer; Answers a, b, c, and d are all true, so the correct answer is e. (paragraph 1.3.1)
+Question: Which of the following is NOT part of the acr
+a) Availability
+b) Consistency
+c) Isolation
+d) Atomicity
+e) Duration
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘a’ is the correct answer; Availability is not part of the acronym ACID. ACID is about transaction processing. Availability is about data.
+
+Question: Which of the following mentions the correct As of data security requirements categories (the so called Four As)?
+a) Access, Availability.
+b) Audit, Availability.
+c) Authentication, Access.
+d) Authorization, Accuracy.
+e) Audit, Accuracy.
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘c’ is the correct answer; Only answer c mentions two correct As. The other answers also mention incorrect 4 s (like Access, Authorization, Accuracy). (paragraph 1.3.6.1)
+
+Question: Latency is the time difference between when data is generated in the source system and when the data is available for use in the target system.
+a) True
+b) False
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Statement is true. It is stated in paragraph 1.3.2.
+
+Question: A thesaurus is a type of co! led vocabulary used for what purpose?
+a) Content management.
+b) Content generation.
+c) Content retrieval.
+d) Content integration.
+e) Content publishing.
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘c’ is the correct answer. A thesaurus is a type of controlled vocabulary used for content retrieval. It combines the characteristics of synonym lists and taxonomies (paragraph 1.3.2.8).
+
+
+Question: Which of the following is NOT a product master data solution to support a business function?
+a) Product information management (PIM).
+b) Product data management (PDM).
+c) Product lifecycle management (PLM).
+d) Product data in a customer relationship management (CRM) system.
+e) Product data in a manufacturing execution system (MES).
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘a’ is the correct answer; Product information management has a different scope and objective. It fulfills the information needs of an individual or organization, while the other answers refer to product information as part of the product data lifecycle from different business perspectives (i.e. PLM, PDM, CRM, MES). (paragraph 1.3.3.8)
+Question: Which of the following statements is NOT correct in the context of approaches for shorter latency requirements?
+a) Batch processing has low latency req
+b) Trickle feeds refer to source accumulatio’
+c) Streaming refers to bus accumulation.
+d) Messaging refers to target accumulation.
+e) All of the above.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘a’ is the correct answer; Batch processing has no low latency requirement.
+Question: Which metadata type describes the content and condition of the data and includes details related to data governance?
+a) Technical metadata.
+b) Administrative metadata.
+c) Business metadata.
+d) Operational metadata.
+e) None of the above.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘c’ is the correct answer; The description of the metadata types is in paragraph 1.3.2.1.
+
+Question: Data quality rules and standards are a critical form of metadata. To be effective they need to be managed like metadata.
+a) True
+b) False
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Statement is true; it is stated in paragraph 2.7.
+
+Question: What do business value measurements on Enterprise Data Architecture NOT track?
+a) Business agility improvements.
+b) Business process changes.
+c) Business quality.
+d) Business operation quality.
+e) Business environment improvements.
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘b’ is the correct answer; Business value measurements track progress towards expected business effects and benefits. Not process changes. (paragraph 6.1)
+Question: Cardinality captures how many of one entity (entity instances) participate in the relationship with how many of the other entity.
+a) True
+b) False
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Statement is true. It is stated in paragraph 1.3.3.2.3.
+
+Question: Which of the following statements is valid concerning sandboxes?
+a) A sandbox is an alternate environment that allows read-only connections to production data
+b) Sandboxes are valuable when performing Proof-of-Concept.
+c) A sandbox can be either a subset of the production system or a completely separate environment.
+d) Sandbox users often have CRUD rights.
+e) All of the above.
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Answer ‘e’ is the correct answer; All the statements are correct, so answer e is correct. (paragraph 1.3.7.2.3)
+
+Question: Which of the following is NOT an encryption method?
+a) Symmetric
+b) Hash
+c) Public-key
+d) Candidate-key
+e) Private-key
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘d’ is the correct answer; A candidate-key is a key that identifies the entity instance to which it belongs. The other answers are indeed encryption methods. (paragraph 1.3.8)
+
+Question: Which of the following is a deliverable in the data integratio d interoperability context diagram?
+a) Data access agreements.
+b) Data needs and standards.
+c) Data semantics.
+d) Source data.
+e) Business goals and strategies.
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘a’ is the correct answer; The other answers are all inputs in the data integration and interoperability context diagram. (paragraph 1) Taxonomies can have different structures. 
+
+Question: Which of the following is NOT a taxonomy structure?
+a) Flat taxonomy.
+b) Hierarchical taxonomy.
+c) Facet taxonomy.
+d) Network taxonomy.
+e) Relational taxonomy.
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Answer ‘e’ is the correct answer. A taxonomy for a relational database can be designed, but a relational taxonomy is not a taxonomy structure itself. Taxonomies are naming structures. (paragraph 1.3.2.5)
+
+Question: ????
+a) True
+b) False
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Statement is true. It can be meaningful at different levels (town, country, state). (paragraph 1.3.2.1.3)
+
+Question: Which of the following is a deliverable in the data warehousing and business intelligence context diagram?
+a) Data products.
+b) ‘IT strategy.
+c) Business requirements.
+d) Industry and external data.
+e) Internal data feeds.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘a’ is the correct answer; The others are inputs in the data warehousing and business intelligence context diagram. (paragraph 1)
+
+Question: Like other forms of data, metadata also has a lifecycle and must be managed.
+a) True
+b) False
+Topic: Metadata Management
+Chapter: 12
+Explanation: Statement is true; it is stated in paragraph 1.3.6.
+
+Question: Which stage is NOT part of the Shewhart/Deming cycle?
+a) Act
+b) Plan
+c) Check
+d) Do
+e) Execute
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘e’ is the correct answer; The Shewart/Deming cycle consists of Plan-Do-Check-Act (paragraph 1.3.6, figure 93).
+Question: ????
+a) imitation.
+b) i mization.
+c) Accuracy.
+d) Storage limitation.
+e) Data minimization.
+Topic: Data Handling Ethics
+Chapter: 2
+Explanation: Answer ‘b’ is the correct answer; Risk minimization is not specifically related to GDPR, but rather to risk management. The GDPR principles can be found in paragraph 3.2.
+
+Question: Which of the following describes a Data Governance Office?
+a) The primary and highest au ity organization for data governance in an organization.
+b) Manages the data governance initiatives.
+c) Ongoing focus on enterprise-level data definitions and data management standards across all knowledge areas.
+d) Communities of interest focused on one or more specific subject areas or projects.
+e) Adepartmental data governance council in large organizations.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘c’ is the correct answer; All answers describe a Data Governance Body, but answer c describes a Data Governance Office. (paragraph 1.3.2)
+
+Question: Which column in the Zachman Framework refers to ‘entities used to build the architecture’?
+a) Where
+b) Who
+c) What
+d) When
+e) How
+Topic: Data Architecture
+Chapter: 4
+Explanation: Answer ‘c’ is the correct answer; ‘What’ is the correct choice that refers to ‘entities used to build the architecture’. The other column descriptions can be found in paragraph 1.3.2.1.
+
+Question: ????
+a) A foreign key is used in physical and sometimes conceptual data model schemes.
+b) Asimple key is one attribute that uniquely identifies an entity instance.
+c) Acompound key is a set of two or more attributes that together uniquely identify an entity instance.
+d) Acomposite key contains one compound key and at least one other simple key or compound key.
+e) Asuper key is any set of attributes that uniquely identify an entity instance.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘a’ is the correct answer; because it is not typically used ina conceptual model but in a relational model. The other answers are correct. (paragraph 1.3.3.2.5; paragraph 1.3.3.2.1)
+
+Question: The CAP theorem states that, at most, three properties can exist in any shared-data system.
+a) True
+b) False
+Topic: Data Storage and Operations
+Chapter: 6
+Explanation: Statement is false; CAP theorem states that at most two of the three properties can exist. The properties are Consistency, Availability and Partition. (paragraph 1.3.5.3)
+
+Question: Which of the following is NOT an example of malware?
+a) Cookies
+b) Spyware
+c) Adware
+d) Worm
+e) Trojan horse
+Topic: Data Security
+Chapter: 7
+Explanation: Answer ‘a’ is the correct answer; Cookies are in principle not malware, even if they can be misused. The intention differs from the intention of malware. The others are certainly malware as explained in paragraph 1.3.16.
+
+Question: Which of the following is an interaction model that describes the way connections are made between systems?
+a) Huband spoke.
+b) Publish-subscribe.
+c) Point-to-point.
+d) Enterprise Service Bus.
+e) All of the above.
+Topic: Data Integration and Interoperability
+Chapter: 8
+Explanation: Answer ‘e’ is the correct answer; All answers are an example of connection between systems in order to transfer data. (paragraph 1.3.6)
+
+Question: E-discovery is the process of finding electronic records that might serve as evidence in a legal action.
+a) True
+b) False
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Statement is true; It is stated in paragraph 1.1.
+
+Question: Which of the following is an input in the reference and master data context diagram?
+a) Master and reference data requirements.
+b) Reusable data services.
+c) Data models and integration patterns.
+d) Cross Functional Requirements.
+e) Reliable reference and master data.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘d’ is the correct answer; Data glossary is the only input the others are deliverables in the reference and master data context diagram. (paragraph 1) 
+
+Question: Data warehouse/business Intelligence projects have three concurrent development tracks: data, technology and business intelligence tools.
+a) True
+b) False
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Statement is true; Data, technology and business intelligence tools are indeed concurrent development tracks. (paragraph 2.3)
+
+Question: Which of the following statements is NOT correct in the context of metadata itself, not in a specific application?
+a) Metadata is essential to data management.
+b) Metadata provides the primary means of capturing and managing organizational knowledge about data.
+c) Metadata improves the alignment between the technology assets and the business organization.
+d) Without reliable metadata an organization does not know what data it has.
+e) Without metadata, an organization may not be able to manage its data at all.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘c’ is the correct answer; This statement is not correct, in fact it refers to one of the objectives of a business glossary (chapter 3, paragraph 2.14). The other statements are correct. (paragraph 1)
+
+Question: What are incorrect assumptions about data sources an example of?
+a) Issues caused by lack of leadership.
+b) Issues caused by data entry processes.
+c) Issues caused by data processing functio!
+d) Issues caused by system design.
+e) Issues caused when fixing issues.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘c’ is the correct answer; There are several cause types of data quality issues. All are described in paragraph 1.3.8.x.
+
+Question: Which of the following is NOT a so-called V-characteristic of Big Data?
+a) Volume
+b) Variety
+c)  Veracity
+d) Vulnerability
+e) Velocity
+Topic: Big Data and Data Science
+Chapter: 14
+Explanation: Answer ‘a’ is the correct answer; Vulnerability is a weakness or defect in a system that allows it be successfully attacked and compromised. (paragraph 1.3.3)
+
+Question: Which of the following is NOT a type of data steward?
+a) Business data steward.
+b) Data owner.
+c) Technical data steward.
+d) Operational data specialist.
+e) Enterprise data steward.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘d’ is the correct answer; An operational data specialist works on a daily basis with data and monitors, analyzes and resolves issues. A data steward is responsible for a dataset or data domain but usually not for also doing the operational data tasks himself. However, some organizations do recognize an operational data steward. (paragraph 1.3.5)
+
+Question: When in dimensional modeling each dimension is collapsed into a single structure, the resulting data model is called a Star Schema.
+a) True
+b) False
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Statement is true. When the dimensions are not collapsed, the resulting data model is called a Snowflake. (paragraph 1.3.5.3.4)
+
+Question: What is the final step in the master data management process?
+a) Data model management.
+b) Data validation, standardization and enrichment.
+c) Data acquisition.
+d) Data sharing and stewardship.
+e) Entity resolution.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘d’ is the correct answer; All the answers are steps in the process. In correct order they are: data model management, data acquisition, data validation, entity resolution and finally data sharing and stewardship. (paragraph 1.3.3.4)
+
+Question: The acronym ETL stands for
+a) Extract, Translate, Load
+b) Extract, Transform, Load
+c) Export, Transfer, Load
+d) Export, Transform, Load
+e) Extract, Transfer, Load
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘b’ is the correct answer; ETL (Extract, Transform, Load) is an important processing function for data warehousing and business intelligence but also for data integration and interoperability and is therefore described in a related chapter (chapter 8, paragraph 1.3.1).
+
+Question: Which of the following does NOT describe operational metadata details of the processing and accessing of data?
+a) Access permissions.
+b) Error logs.
+c) Volumetric and usage patterns.
+d) Data sharing rules and agreements.
+e) Service level agreements.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘a’ is the correct answer; Access permissions are not operational metadata but instead an example of technical metadata. (paragraph 1.3.2.3)
+
+Question: Which of the following is a deliverable in the data quality management context diagram?
+a) DQM procedures.
+b) Data lineage.
+c) Business rules.
+d) Technical metadata.
+e) Data quality expectations.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘a’ is the correct answer; The others are inputs in the data quality management context diagram. (paragraph 1)
+
+Question: Which principle for data asset accounting is described as ‘If a risk is known, it must be reported’?
+a) Audit principle.
+b) Due diligence principle.
+c) Risk principle.
+d) Going concern principle.
+e) Value principle.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘b’ is the correct answer; All these mentioned principles are Generally Accepted Information Principles. The due diligence principle is described here. (paragraph 1.3.7)
+
+Question: Which of the following is NOT a NoSQL database type?
+a) Document
+b) Anchor
+c) Key-value
+d) Column-oriented
+e) Graph
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘b’ is the correct answer; Anchor is a basic modeling concept in anchor modeling; a technique suited for information that changes over time in both structure and content. (paragraph 1.3.4.6)
+
+Question: A system of record is an authoritative system where data consumers can obtain reliable data to support transactions and analysis.
+a) True
+b) False
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Statement is false; This statement describes a system of reference. Data consumers can obtain the data. A system of record is an authoritative system where data is created/captured through a defined set of rules and expectations. (paragraph 1.3.3.1)
+
+Question: Which of the following is NOT a storage area in a data warehouse architecture?
+a) Operational data store.
+b) Data mart.
+c) Cube.
+d) Data lake.
+e) Central warehouse.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘d’ is the correct answer; A data lake is not a storage area of a warehouse architecture. It is typically part of a big data architecture. And an important difference is that in a data lake environment the data is not aggregated like a data warehouse storage area. (paragraph 1.3.7.2, figure 82)
+
+Question: The acronym CMDB stands for
+a) Configuration Master Data Base
+b) Configuration Management Data Base
+c) Change Management Data Base
+d) Configuration Monitoring Data Base
+e) Capture Management Data Base
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘b’ is the correct answer; In the DAMA-DMBOK it is described in detail in the section on configuration management tools in the context of metadata (paragraph1.3.5.4), but mostly it is part of topics related to IT assets and the contractual details of the asset. Each asset in CDMB is referred to as a CI (configuration item).
+
+Question: Data integration tools provide metadata about the execution of the various data integration jobs, including last successful run, duration, and job status.
+a) True
+b) False
+Topic: Metadata Management
+Chapter: 13
+Explanation: Statement is true; it is stated in paragraph 1.3.5.6.
+
+Question: ????
+a) Enable common understanding of the core business concepts and terminology.
+b) Tobea bridge between business strategy and technology execution.
+c) Reduce the risk that data will be misused due to inconsistent understanding of the business concepts.
+d) Improve the alignment between technology assets and the business organization.
+e) Maximize the search capability and enable access to documented institutional Knowledge.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘b’ is the correct answer; Answers a, c, d, and e are objectives of a business glossary. (paragraph 2.14)
+
+Question: In data modeling what is the purpose of a foreign key?
+a) It assures that a value in a specific column in a table is unique.
+b) It establishes relationships between tables/entities.
+c) It is an additional key that can be used in addition to the primary key to locate specific data.
+d) It serves a technical function in a table, not visible to end users.
+e) It identifies the entity instance to which it belongs.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘b’ is the correct answer. Answer a describes a primary key. Answer c describes a secondary key. A surrogate key is described in answer d. And finally answer e describes a candidate key. (paragraph 1.3.3.2.5)
+
+Question: Which of the following is NOT a common business driver of master data
+a) Meeting organizational data requirements.
+b) Managing data quality.
+c) Managing the costs of data integration.
+d) Reducing risk.
+e) Making data available in the format and timeframe needed.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘e’ is the correct answer; It describes a goal of data integration and interoperability (chapter 8, paragraph 1.2). For master data the management format and timeframe are not the leading issues. It is more about risk, costs and quality. Answers a, b, c and d are common business drivers indeed. (paragraph 1.1)
+
+Question: In modern data warehouse solutions, it is not only structured data that can be processed but also semi-structured and unstructured data.
+a) True
+b) False
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Statement is true. With changing requirements for (big) data processing and advanced technology enhancements, different types of data can be processed and made available for analytics and business intelligence. (paragraph 1.3.3)
+
+Question: Which of the following statements about metadata types is NOT correct?
+a) Descriptive metadata describes a resource and enables identification and retrieval.
+b) Structural metadata describes relationships within and among resources and their components parts.
+c) Administrative metadata is used to manage resources over their lifecycle.
+d) Business metadata focuses largely on the content and condition of the data and includes the technical names and definitions.
+e) Operational metadata describes details of the processing and accessing of data.
+Topic: Metadata Management
+Chapter: 12
+Explanation: Answer ‘d’ is the correct answer; Business data includes non-technical names and definitions. ‘Technical’ in this statement is incorrect. (paragraph 1.3.2.3)
+
+Question: Which of the following is NOT a level of granularity for data quality measurements?
+a) Instance.
+b) Dataset.
+c) Data record.
+d) Data element.
+e) Data quality rule.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘e’ is the correct answer; A data quality rule defines how and what to measure and to validate. Granularity is about the level and the content of the data itself. (paragraph 2.7.2)
+
+Question: Who is responsible for the quality and use of their organization’s data assets?
+a) Data Architect
+b) Data Modeler
+c) Chief Information Officer
+d) Database Administrator
+e) Data Steward
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘e’ is the correct answer; A Data Architect and a Data Modeler are related to data architecture. The Chief Information Officer is responsible for IT across the enterprise. A database administrator is responsible for operational database management. (paragraph 1.3.4)
+
+Question: Which of the following is a class operation offered by entity-relationship physical models?
+a) Public: externally visible.
+b) Internally visible: visible to children objects.
+c) Private: hidden.
+d) Confidential.
+e) All of the above.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘a’ is the correct answer; Answers a, b, c are all class operations but an E-R physical model only offers public access. Confidential is a restriction level for data security. (paragraph 1.3.4.3)
+
+Question: Which of the following is NOT a guiding principle for a data warehouse implementation?
+a) One-size fits all.
+b) Start with the end in mind.
+c) Focus on business goals.
+d) Build metadata with the data warehouse.
+e) Collaborate.
+Topic: Data Warehousing and Business Intelligence
+Chapter: 11
+Explanation: Answer ‘a’ is the correct answer; The opposite is often the case; use the right tools and products for each group of data consumers. (paragraph 1.2)
+
+Question: A bi-directional metadata architecture is an example of a hybrid metadata architecture.
+a) True
+b) False
+
+Explanation: The statement is false. A bi-directional metadata architecture approach allows metadata to change in any part of the architecture and then feedback is coordinated from the repository into its original source despite its ‘physical’ architecture. (paragraph 1.3.6.4)
+
+Question: In developing data quality metrics, which characteristic should be taken into account?
+a) Accountability
+b) Acceptability
+c) Measurability
+d) Controllability
+e) All of the above
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘e’ is the correct answer; All the mentioned characteristics are identified as worth the time and effort. (paragraph 4.4)
+
+Question: Which of the following is NOT an example of touch points that support alignment and cohesiveness of an enterprise data governance in areas outside the direct authority of the Chief Data Officer?
+a) Procurement and contracts.
+b) Regulatory compliance.
+c) Budget and funding.
+d) System development lifecycle framework.
+e) Business alignment assessment.
+Topic: Data Governance
+Chapter: 3
+Explanation: Answer ‘e’ is the correct answer; Business alignment assessment is an activity undertaken when performing a readiness assessment (paragraph 2.2). The others are correct and can be found in paragraph 2.4.
+
+Question: ????
+a) Encrypting sensitive data.
+b) Organizing data to reduce redundancy and improve data integrity.
+c) Converting data into a standardized format.
+d) Backing-up data for recovery purposes.
+e) Removal of details in such a way to broaden applicability to a wide class of situations.
+Topic: Data Modeling and Design
+Chapter: 5
+Explanation: Answer ‘b’ is the correct answer; Data normalization is the process of organizing data to minimize redundancy and improve data integrity. It involves structuring a database in such a way that duplication and inconsistent dependency are reduced. It is not about the format itself. (paragraph 1.3.6)
+
+Question: ISO/IEC 11179 describes the minimal components of a basic quality management system.
+a) True
+b) False
+Topic: Document and Content Management
+Chapter: 9
+Explanation: Statement is false; ISO 9001describes the minimal components of a basis quality management system. (paragraph 1.3.3.1). ISO/IEC 11179 provides a framework for defining a metadata registry. (chapter 12, paragraph 1.3.3)
+
+Question: SPC is used for control, detection, and improvements. What is SPC an acronym for?
+a) Special Process Causes.
+b) Statistical Process Control.
+c) Special Process Control.
+d) Statistical Process Causes.
+e) Statistical Process Chart.
+Topic: Data Quality Management
+Chapter: 13
+Explanation: Answer ‘b’ is the correct answer; It is described in paragraph 4.5.
+
+Question: Which of the following activities is a basic step in planning for master data management?
+a) Identify candidate sources that will provide a comprehensive view of the master data entities.
+b) Develop rules for accurate matching and merging of entity instances.
+c) Establish an approach to identify and restore inappropriate matched and merged data.
+d) Establish an approach to distribute trusted data to systems across the enterprise.
+e) All of the above.
+Topic: Reference and Master Data
+Chapter: 10
+Explanation: Answer ‘e’ is the correct answer; The activities a, b, c, and d are all basic steps for planning master data management (paragraph 1.3.3).
+
+
